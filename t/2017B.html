@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2017 – varianta B – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2017 – varianta B">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2017 – varianta B</h1><p class="src">Zdroj: MA_2017_5_B.pdf + MA_5_B_200417_klic.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2017B-1" data-task="2017B-1">1</a><a href="#u2017B-2" data-task="2017B-2">2</a><a href="#u2017B-3" data-task="2017B-3">3</a><a href="#u2017B-4" data-task="2017B-4">4</a><a href="#u2017B-5" data-task="2017B-5">5</a><a href="#u2017B-6" data-task="2017B-6">6</a><a href="#u2017B-7" data-task="2017B-7">7</a><a href="#u2017B-8" data-task="2017B-8">8</a><a href="#u2017B-9" data-task="2017B-9">9</a><a href="#u2017B-10" data-task="2017B-10">10</a><a href="#u2017B-11" data-task="2017B-11">11</a><a href="#u2017B-12" data-task="2017B-12">12</a><a href="#u2017B-13" data-task="2017B-13">13</a><a href="#u2017B-14" data-task="2017B-14">14</a></div></div>
+<section class="task" id="u2017B-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2017B:1.1">
+<p class="q"><b class="sid">1.1</b> 200 · 4 · 60 + 60 − 60 · 2 · 400 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Všimni si, že 200 · 4 = 800 a 2 · 400 = 800.</p>
+<div class="sol" hidden><ol><li hidden>200 · 4 · 60 = 800 · 60 = 48 000.</li><li hidden>60 · 2 · 400 = 60 · 800 = 48 000.</li><li hidden>48 000 + 60 − 48 000 = 60.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>60</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:1.2">
+<p class="q"><b class="sid">1.2</b> 51 + 51 + 7 · 51 + 51 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Samé číslo 51. Kolik padesátjedniček je dohromady?</p>
+<div class="sol" hidden><ol><li hidden>51 se tu vyskytuje 1 + 1 + 7 + 1 = 10krát.</li><li hidden>10 · 51 = 510.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>510</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-2" data-tags="po-t-n logika-a-kombinatorika">
+<h3><span class="num">Úloha 2</span><span class="pts">3 b.</span><span class="tag">počítání</span><span class="tag">logika a kombinatorika</span></h3>
+<div class="sub" data-key="2017B:2">
+<p class="q"><b class="sid">2</b> 136▢ : 11 + 229▢ : 11 = ?  Doplňte číslice tak, aby obě dělení vyšla beze zbytku, a příklad vypočtěte.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Dělitelnost 11: střídavý součet číslic (1. − 2. + 3. − 4. …) musí být 0 nebo násobek 11.</p>
+<div class="sol" hidden><ol><li hidden>Číslo je dělitelné 11, když střídavý součet jeho číslic je 0 nebo násobek 11.</li><li hidden><b>136▢</b>: 1 − 3 + 6 − ▢ = 4 − ▢ = 0, takže ▢ = 4. Číslo je 1 364 (1 364 : 11 = 124).</li><li hidden><b>229▢</b>: 2 − 2 + 9 − ▢ = 9 − ▢ = 0, takže ▢ = 9. Číslo je 2 299 (2 299 : 11 = 209).</li><li hidden>Příklad: 1 364 : 11 + 2 299 : 11 = 124 + 209 = 333.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 364 : 11 + 2 299 : 11 = 333</b></p>
+<p class="tip">⭐ Jiná cesta: zkoušej poslední číslici 0 až 9 a dělej dělení. Násobky 11 jsou 1 364 = 11 · 124 a 2 299 = 11 · 209.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-3" data-tags="as slovn-lohy">
+<h3><span class="num">Úloha 3</span><span class="pts">4 b.</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Medvědí dvojice jí jablka stále stejným tempem. Medvěd sní za stejnou dobu dvakrát více jablek než medvědice. Medvědice spořádá 5 jablek za 40 sekund.</p>
+<div class="sub" data-key="2017B:3.1">
+<p class="q"><b class="sid">3.1</b> Za kolik sekund sní medvěd jedno jablko?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik jablek sní medvěd za 40 s?</p>
+<div class="sol" hidden><ol><li hidden>Za 40 s sní medvěd dvakrát víc než medvědice: 2 · 5 = 10 jablek.</li><li hidden>Jedno jablko: 40 : 10 = 4 s.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>za 4 sekundy</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:3.2">
+<p class="q"><b class="sid">3.2</b> Kolik jablek sní medvědice za 4 minuty?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 4 minuty = 240 sekund. Kolikrát se vejde 40 s do 240 s?</p>
+<div class="sol" hidden><ol><li hidden>4 min = 240 s.</li><li hidden>240 : 40 = 6, takže 6 „čtyřicetisekundovek“.</li><li hidden>6 · 5 = 30 jablek.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>30 jablek</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-4" data-tags="slovn-lohy grafy-a-tabulky">
+<h3><span class="num">Úloha 4</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">grafy a tabulky</span></h3>
+<p class="intro">Na plánku lyžařské trati je místo startu, stanoviště A, B a stánek. Vzdálenost B a A je 18 km. Start je od stanoviště B třikrát dál než od A. Stánek je o 4 km blíž ke stanovišti A než ke stanovišti B.</p>
+<img class="fig" src="../img/2017B_4.png" alt="Obrázek k úloze 4" loading="lazy">
+<div class="sub" data-key="2017B:4.1">
+<p class="q"><b class="sid">4.1</b> Jak daleko je start od stanoviště B?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Označ vzdálenost startu od A jako 1 díl.</p>
+<div class="sol" hidden><ol><li hidden>Start je za A. Vzdálenost start–A je 1 díl, start–B je 3 díly. Úsek A–B je rozdíl: 3 − 1 = 2 díly = 18 km.</li><li hidden><span class="bars"><span class="br"><span class="bl">Start–A</span><span class="u" style="background:#4f86f7">3 díly od startu k B</span></span><span class="br"><span class="bl">A–B</span><span class="u" style="background:#f2a541">3 díly od startu k B</span><span class="u" style="background:#f2a541">3 díly od startu k B</span></span></span></li><li hidden>1 díl = 9 km, start je od B 3 · 9 = 27 km.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>27 km</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:4.2">
+<p class="q"><b class="sid">4.2</b> Jak daleko je stánek od stanoviště A?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Stánek leží mezi B a A. Součet obou vzdáleností je 18 km, rozdíl je 4 km.</p>
+<div class="sol" hidden><ol><li hidden>Stánek je mezi B a A. Vzdálenosti: od A = x, od B = x + 4 (je blíž k A).</li><li hidden>Dohromady 18 km: x + x + 4 = 18, takže 2x = 14, x = 7.</li><li hidden>Stánek je od A vzdálen 7 km (od B 11 km).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>7 km</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-5" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 5</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Tři stejně těžké bedny váží tolik jako pět stejných krabic. Největší náklad, který se smí převážet ve výtahu, váží tolik jako 35 krabic.</p>
+<div class="sub" data-key="2017B:5.1">
+<p class="q"><b class="sid">5.1</b> Největší počet beden, které se smí naložit do prázdného výtahu.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik krabic váží 3 bedny? Kolik trojic beden se vejde do 35 krabic?</p>
+<div class="sol" hidden><ol><li hidden>3 bedny = 5 krabic.</li><li hidden>35 krabic = 7 · 5 krabic, tedy 7 trojic beden.</li><li hidden>7 · 3 = 21 beden.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>21 beden</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:5.2">
+<p class="q"><b class="sid">5.2</b> Největší počet krabic, které se smí do výtahu přidat k 6 bednám.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik krabic váží 6 beden?</p>
+<div class="sol" hidden><ol><li hidden>6 beden jsou 2 trojice, tedy 2 · 5 = 10 krabic.</li><li hidden>Zbývá 35 − 10 = 25 krabic.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>25 krabic</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-6" data-tags="slovn-lohy jednotky logika-a-kombinatorika">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">jednotky</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Tři tyče dlouhé 112 cm, 72 cm a 56 cm byly beze zbytku rozřezány na stejně dlouhé špalíčky. Vzniklo 60 špalíčků. Ze všech špalíčků děti postavily 12 stejně vysokých sloupků.</p>
+<div class="sub" data-key="2017B:6.1">
+<p class="q"><b class="sid">6.1</b> Délka jednoho špalíčku v cm.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik cm měří všechny tři tyče dohromady?</p>
+<div class="sol" hidden><ol><li hidden>Všechny tyče dohromady: 112 + 72 + 56 = 240 cm.</li><li hidden>Rozřezali jsme je na 60 stejných špalíčků: 240 : 60 = 4 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>4 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:6.2">
+<p class="q"><b class="sid">6.2</b> Z kolika špalíčků se skládá jeden sloupek?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>60 špalíčků rozdělíme na 12 sloupků: 60 : 12 = 5 špalíčků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>5 špalíčků</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:6.3">
+<p class="q"><b class="sid">6.3</b> Výška jednoho sloupku v cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Sloupek je 5 špalíčků na sobě po 4 cm: 5 · 4 = 20 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>20 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:6.4">
+<p class="q"><b class="sid">6.4</b> Kolik špalíčků vzniklo rozřezáním nejkratší tyče?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Nejkratší tyč má 56 cm, špalíček 4 cm: 56 : 4 = 14.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>14 špalíčků</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<p class="intro">V rovině leží bod S a přímka p, která prochází bodem N.</p>
+<div class="sub" data-key="2017B:7.1">
+<p class="q"><b class="sid">7.1</b> Sestrojte kružnici k se středem S, která prochází bodem N. Další průsečík kružnice k a přímky p označte K.</p>
+<img class="fig" src="../img/2017B_7.png" alt="Obrázek 7.1" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Poloměr kružnice je |SN|.</p>
+<div class="sol" hidden><ol><li hidden>Kružítko napíchneme do S a nastavíme na vzdálenost |SN|.</li><li hidden>Narýsujeme kružnici k. Prochází bodem N.</li><li hidden>Přímka p protne kružnici ještě v druhém bodě: to je <b>K</b>.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2017B_7k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>kružnice k, bod K</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:7.2">
+<p class="q"><b class="sid">7.2</b> Body K, N jsou dva ze čtyř vrcholů obdélníku KLMN. Všechny vrcholy leží na kružnici k. Sestrojte chybějící vrcholy L, M a obdélník narýsujte.</p>
+<img class="fig" src="../img/2017B_7.png" alt="Obrázek 7.2" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Úhlopříčky obdélníku vepsaného do kružnice jsou průměry. Kudy vedou úhlopříčky KM a LN?</p>
+<div class="sol" hidden><ol><li hidden>Obdélník KLMN má vrcholy na kružnici, jeho úhlopříčky procházejí středem S a jsou to průměry kružnice.</li><li hidden>Úhlopříčka KM je průměr z bodu K: přímka KS protne kružnici v druhém bodě, to je <b>M</b>.</li><li hidden>Úhlopříčka NL je průměr z bodu N: přímka NS protne kružnici v druhém bodě, to je <b>L</b>.</li><li hidden>Narýsujeme obdélník KLMN.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2017B_7k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>obdélník KLMN</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:7.3">
+<p class="q"><b class="sid">7.3</b> Body M, N jsou vrcholy trojúhelníku MNO, který má stejně dlouhé strany MN a NO. Chybějící vrchol O leží na polopřímce SN. Sestrojte bod O a trojúhelník narýsujte.</p>
+<img class="fig" src="../img/2017B_7.png" alt="Obrázek 7.3" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Bod O je od N stejně daleko jako M. Narýsuj polopřímku SN a kružnici se středem N.</p>
+<div class="sol" hidden><ol><li hidden>Narýsujeme polopřímku SN (začíná v S, prochází N).</li><li hidden>Kružítko napíchneme do N a nastavíme na vzdálenost |NM|. Narýsujeme kružnici.</li><li hidden>Kružnice protne polopřímku SN v bodě <b>O</b> (za N, mimo kružnici k).</li><li hidden>Narýsujeme trojúhelník MNO: |NO| = |NM|.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2017B_7k.png" alt="Řešení 7.3" loading="lazy">
+<p class="ans">Výsledek: <b>bod O a trojúhelník MNO</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-8" data-tags="jednotky geometrie">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">jednotky</span><span class="tag">geometrie</span></h3>
+<div class="sub" data-key="2017B:8.1">
+<p class="q"><b class="sid">8.1</b> Vzdálenost 32 cm je 4krát větší než vzdálenost 128 mm.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Převeď na stejné jednotky.</p>
+<div class="sol" hidden><ol><li hidden>128 mm = 12,8 cm.</li><li hidden>32 : 12,8 = 2,5, ne 4. (4krát větší by bylo 51,2 cm.)</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:8.2">
+<p class="q"><b class="sid">8.2</b> Vzdálenost 128 mm je 4krát větší než vzdálenost 32 cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>128 mm = 12,8 cm je menší než 32 cm, tedy nemůže být 4krát větší.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:8.3">
+<p class="q"><b class="sid">8.3</b> Čtverec se stranou délky 6 cm je možné rozdělit na 9 čtverců se stranou délky 20 mm.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 6 cm = 60 mm.</p>
+<div class="sol" hidden><ol><li hidden>6 cm = 60 mm. Na stranu se vejdou 3 čtverečky po 20 mm.</li><li hidden>Čtverec 3 × 3 = 9 čtverečků. Platí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-9" data-tags="geometrie prostorov-p-edstavivost">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">prostorová představivost</span></h3>
+<p class="intro">V pěti obrázcích je vždy dvojice útvarů (nahoře a dole). Ve kterých je dvojice souměrná podle osy o (vodorovná přímka uprostřed)?</p>
+<img class="fig" src="../img/2017B_9.png" alt="Obrázek k úloze 9" loading="lazy">
+<div class="sub" data-key="2017B:9">
+<p class="q"><b class="sid">9</b> Ve kterém z pěti obrázků je dvojice útvarů souměrná podle vyznačené osy o? (A jen v 1, B jen v 2, C ve dvou, D ve třech, E ve čtyřech)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zrcadlový obraz: vzdálenost bodů od osy je stejná nahoře i dole. Zkontroluj, zda se „tlusté“ konce zrcadlí na „tlusté“.</p>
+<div class="sol" hidden><ol><li hidden>Souměrný útvar leží „obráceně“ zrcadlově podle osy: co je nad osou vlevo, je pod osou vlevo, jen vzhůru nohama.</li><li hidden>V obrázku 1 je spodní útvar přesným zrcadlovým obrazem horního. U ostatních čtyř obrázků je spodní útvar jinak posunutý, otočený nebo jinak zalomený, nejsou souměrné.</li><li hidden>Souměrná dvojice je jen v obrázku 1.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) jen v obrázku 1</b></p>
+<p class="tip">⭐ Ověř každý obrázek tak, že si papír přeložíš podle osy o a podíváš se, zda se útvary kryjí. Výsledek podle klíče.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-10" data-tags="grafy-a-tabulky slovn-lohy">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">grafy a tabulky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Každé ze 100 dětí uvedlo jednu aktivitu, kterou má nejraději. Výsledky jsou v diagramu (kolový diagram). Lezení nebo kino má nejraději polovina všech dětí. Dětí, které mají nejraději fotbal, je dvakrát víc než těch, které mají nejraději cyklistiku.</p>
+<img class="fig" src="../img/2017B_10.png" alt="Obrázek k úloze 10" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z diagramu: lezení 19 dětí, plavání 26 dětí.</li></ul></details>
+<div class="sub" data-key="2017B:10">
+<p class="q"><b class="sid">10</b> Kolik dětí má nejraději fotbal? (A 12, B 14, C 16, D 18, E 20)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik dětí zbývá na fotbal a cyklistiku dohromady?</p>
+<div class="sol" hidden><ol><li hidden>Lezení + kino = polovina ze 100 = 50 dětí, takže kino má 50 − 19 = 31 dětí.</li><li hidden>Dohromady lezení + kino + plavání = 50 + 26 = 76. Na fotbal a cyklistiku zbývá 100 − 76 = 24 dětí.</li><li hidden>Fotbal je 2 díly, cyklistika 1 díl, dohromady 3 díly = 24: 1 díl = 8.</li><li hidden><span class="bars"><span class="br"><span class="bl">Cyklistika</span><span class="u" style="background:#4f86f7">24 dětí</span></span><span class="br"><span class="bl">Fotbal</span><span class="u" style="background:#f2a541">24 dětí</span><span class="u" style="background:#f2a541">24 dětí</span></span></span></li><li hidden>Fotbal má 2 · 8 = 16 dětí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 16 dětí</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-11" data-tags="geometrie obsah">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span></h3>
+<p class="intro">Ve čtvercové síti jsou tři trpaslíci se šedými čepicemi A, B, C.</p>
+<img class="fig" src="../img/2017B_11.png" alt="Obrázek k úloze 11" loading="lazy">
+<div class="sub" data-key="2017B:11">
+<p class="q"><b class="sid">11</b> Která ze zakreslených čepic pokrývá na obrázku největší část plochy? (A čepice A, B čepice B, C čepice C, D dvě stejně velké a jedna menší, E všechny stejné)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej obsah každé čepice ve čtverečcích sítě: trojúhelník základna · výška : 2, lichoběžník (a + c) · výška : 2.</p>
+<div class="sol" hidden><ol><li hidden><b>Čepice A</b> je trojúhelník: základna 6 čtverečků, výška 5 čtverečků. Obsah 6 · 5 : 2 = 15.</li><li hidden><b>Čepice B</b> je lichoběžník: základny 4 a 2 čtverečky, výška 5. Obsah (4 + 2) · 5 : 2 = 15.</li><li hidden><b>Čepice C</b> je trojúhelník: základna 5 čtverečků, výška 6. Obsah 5 · 6 : 2 = 15.</li><li hidden>Všechny tři mají stejný obsah.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) všechny tři stejně velké části plochy</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-12" data-tags="zlomky slovn-lohy">
+<h3><span class="num">Úloha 12</span><span class="pts">2 b.</span><span class="tag">zlomky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Letos do taneční skupiny přibylo 6 dívek a 6 chlapců. Oproti předešlému roku se počet dívek zvýšil o polovinu a počet chlapců na dvojnásobek.</p>
+<div class="sub" data-key="2017B:12">
+<p class="q"><b class="sid">12</b> Kolik dětí je letos v taneční skupině? (A méně než 20, B 20, C 25, D 30, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Přibylo 6 dívek, to je polovina dřívějšího počtu.</p>
+<div class="sol" hidden><ol><li hidden>Dívky: o polovinu víc, přibylo 6, takže polovina dívek loni je 6, loni jich bylo 12, letos 18. <span class="bars"><span class="br"><span class="bl">Loni</span><span class="u" style="background:#4f86f7">6 dívek</span><span class="u" style="background:#4f86f7">6 dívek</span></span><span class="br"><span class="bl">Letos</span><span class="u" style="background:#f2a541">6 dívek</span><span class="u" style="background:#f2a541">6 dívek</span><span class="u" style="background:#f2a541">6 dívek</span></span></span></li><li hidden>Chlapci: počet se zdvojnásobil, přibylo 6, takže loni jich bylo 6, letos 12. <span class="bars"><span class="br"><span class="bl">Loni</span><span class="u" style="background:#4f86f7">6 chlapců</span></span><span class="br"><span class="bl">Letos</span><span class="u" style="background:#f2a541">6 chlapců</span><span class="u" style="background:#f2a541">6 chlapců</span></span></span></li><li hidden>Letos 18 + 12 = 30 dětí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 30 dětí</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-13" data-tags="prostorov-p-edstavivost logika-a-kombinatorika">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">prostorová představivost</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Čtyři různé díly stavebnice jsou složené z 1 až 4 kostek (1. díl 1 kostka, 2. díl 2 kostky nad sebou, 3. díl 3 kostky ve tvaru L, 4. díl 4 kostky). Z těchto dílů se dá několika způsoby postavit pět staveb.</p>
+<img class="fig" src="../img/2017B_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<div class="sub" data-key="2017B:13.1">
+<p class="q"><b class="sid">13.1</b> Kolik staveb je možné postavit jen z druhých dílů? (A pět, B čtyři, C tři, D dvě, E jedna, F žádná)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Druhý díl jsou dvě kostky, takže stavba musí mít sudý počet kostek a rozdělit se na dvojice sousedních kostek.</li><li hidden>Podle obrázku to jde u čtyř ze všech pěti staveb.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) čtyři stavby</b></p>
+<p class="tip">⭐ Počítej kostky v každé stavbě a zkoušej je rozdělit na dvojice. Výsledek podle klíče.</p>
+</div></div></div>
+<div class="sub" data-key="2017B:13.2">
+<p class="q"><b class="sid">13.2</b> Ve kolika stavbách je možné použít čtvrtý díl?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Čtvrtý díl má 4 kostky ve tvaru „T“ (tři vedle sebe a čtvrtá nad prostřední). Hledáme ve stavbách takový tvar.</li><li hidden>Podle obrázku se to dá ve dvou stavbách.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) dvě stavby</b></p>
+<p class="tip">⭐ Výsledek podle klíče.</p>
+</div></div></div>
+<div class="sub" data-key="2017B:13.3">
+<p class="q"><b class="sid">13.3</b> Ve kolika stavbách je možné použít dvakrát třetí díl (a případně i jiné díly)?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Třetí díl je „L“ ze tří kostek, dvakrát je to 6 kostek. Stavba musí mít aspoň 6 kostek a jít rozdělit na dva L a zbytek.</li><li hidden>Podle obrázku jsou to tři stavby.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) tři stavby</b></p>
+<p class="tip">⭐ Výsledek podle klíče.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2017B-14" data-tags="geometrie posloupnosti-a-vzory">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">geometrie</span><span class="tag">posloupnosti a vzory</span></h3>
+<p class="intro">Uvnitř šedého čtverce je umístěn bílý čtverec, jehož vrcholy dělí každou stranu šedého čtverce na úseky 1 cm a 2 cm. Obdobně se v řadě umístí více stejných bílých čtverců do šedého obdélníku.</p>
+<img class="fig" src="../img/2017B_14.png" alt="Obrázek k úloze 14" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Jeden bílý čtverec: šedý čtverec má strany 1 + 2 = 3 cm. Každý další bílý čtverec v řadě posune bílou řadu o <b>2 cm</b> na jednu stranu a o <b>1 cm</b> na druhou.</li><li>Obdélník s <b>n</b> bílými čtverci má strany <b>2n + 1</b> a <b>n + 2</b> (1 čtverec: 3 a 3, 2 čtverce: 5 a 4).</li></ul></details>
+<div class="sub" data-key="2017B:14.1">
+<p class="q"><b class="sid">14.1</b> Délky stran šedého obdélníku se dvěma bílými čtverci.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>n = 2: strany 2 · 2 + 1 = 5 cm a 2 + 2 = 4 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>4 cm a 5 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:14.2">
+<p class="q"><b class="sid">14.2</b> Délky stran šedého obdélníku s pěti bílými čtverci.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>n = 5: strany 2 · 5 + 1 = 11 cm a 5 + 2 = 7 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>7 cm a 11 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2017B:14.3">
+<p class="q"><b class="sid">14.3</b> Delší strana šedého obdélníku měří 85 cm. Jaká je kratší strana?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Delší strana je 2n + 1. Najdi n.</p>
+<div class="sol" hidden><ol><li hidden>2n + 1 = 85, takže 2n = 84 a n = 42 bílých čtverců.</li><li hidden>Kratší strana: n + 2 = 44 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>44 cm</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2017A.html">← 2017 – varianta A</a><a href="2017O.html">2017 – ilustrační test (osmiletá gymnázia) →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

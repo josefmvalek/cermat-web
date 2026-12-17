@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022 – varianta C – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2022 – varianta C">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2022 – varianta C</h1><p class="src">Zdroj: M5C_2022_DT.pdf + M5C_2022_KLIC.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2022C-1" data-task="2022C-1">1</a><a href="#u2022C-2" data-task="2022C-2">2</a><a href="#u2022C-3" data-task="2022C-3">3</a><a href="#u2022C-4" data-task="2022C-4">4</a><a href="#u2022C-5" data-task="2022C-5">5</a><a href="#u2022C-6" data-task="2022C-6">6</a><a href="#u2022C-7" data-task="2022C-7">7</a><a href="#u2022C-8" data-task="2022C-8">8</a><a href="#u2022C-9" data-task="2022C-9">9</a><a href="#u2022C-10" data-task="2022C-10">10</a><a href="#u2022C-11" data-task="2022C-11">11</a><a href="#u2022C-13" data-task="2022C-13">13</a><a href="#u2022C-14" data-task="2022C-14">14</a></div></div>
+<section class="task" id="u2022C-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2022C:1.1">
+<p class="q"><b class="sid">1.1</b> ▢ : 21 + 6 = 14</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Jdi pozpátku: co musí být ▢ : 21?</p>
+<div class="sol" hidden><ol><li hidden>▢ : 21 + 6 = 14, takže ▢ : 21 = 14 − 6 = 8.</li><li hidden>▢ = 8 · 21 = 168.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>168</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:1.2">
+<p class="q"><b class="sid">1.2</b> 213 : ▢ = 14, zbytek 3</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zbytek 3 pryč: 213 − 3 se dělí beze zbytku.</p>
+<div class="sol" hidden><ol><li hidden>Beze zbytku se dělí 213 − 3 = 210.</li><li hidden>210 : ▢ = 14, takže ▢ = 210 : 14 = 15.</li><li hidden>Kontrola: 14 · 15 = 210, 210 + 3 = 213 ✔ a zbytek 3 je menší než 15 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>15</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-2" data-tags="jednotky as slovn-lohy">
+<h3><span class="num">Úloha 2</span><span class="pts">4 b.</span><span class="tag">jednotky</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<div class="sub" data-key="2022C:2.1">
+<p class="q"><b class="sid">2.1</b> Z kabelu dlouhého 610 cm jsme uřízli pět půlmetrových kusů a zbytek rozdělili na 9 stejných dílů. Kolik cm měří jeden díl?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Půlmetr je 50 cm.</p>
+<div class="sol" hidden><ol><li hidden>Pět půlmetrových kusů: 5 · 50 = 250 cm.</li><li hidden>Zbytek: 610 − 250 = 360 cm.</li><li hidden>360 : 9 = 40 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>40 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:2.2">
+<p class="q"><b class="sid">2.2</b> Cesta na kole trvá 1 hodinu a 50 minut. S přívozem je kratší o tři čtvrtě hodiny. Kolik minut trvá cesta s přívozem?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Tři čtvrtě hodiny = 45 minut.</p>
+<div class="sol" hidden><ol><li hidden>1 h 50 min = 60 + 50 = 110 minut.</li><li hidden>Tři čtvrtě hodiny = 45 minut.</li><li hidden>110 − 45 = 65 minut.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>65 minut (1 hodina 5 minut)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-3" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 3</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Kapli si během dne prohlédlo 630 návštěvníků. Na každou prohlídku šla stejně početná skupina s jedním ze 5 průvodců. Každý průvodce provedl 4 skupiny dopoledne a 2 odpoledne.</p>
+<div class="sub" data-key="2022C:3.1">
+<p class="q"><b class="sid">3.1</b> Kolik návštěvníků bylo v jedné skupině?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik skupin bylo celkem?</p>
+<div class="sol" hidden><ol><li hidden>Každý průvodce provedl 4 + 2 = 6 skupin.</li><li hidden>Všichni průvodci: 5 · 6 = 30 skupin.</li><li hidden>630 : 30 = 21 návštěvníků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>21 návštěvníků</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:3.2">
+<p class="q"><b class="sid">3.2</b> Kolik návštěvníků si kapli prohlédlo dopoledne?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Dopoledních skupin: 5 · 4 = 20.</li><li hidden>20 · 21 = 420 návštěvníků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>420 návštěvníků</b></p>
+<p class="tip">⭐ Kontrola: odpoledne 5 · 2 · 21 = 210, 420 + 210 = 630 ✔.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-4" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 4</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Bylo 300 kříd v krabičkách dvou velikostí. Menších krabiček bylo 5 a celkem v nich bylo tolik kříd jako ve 3 větších. V každé větší krabičce je 10 kříd.</p>
+<div class="sub" data-key="2022C:4.1">
+<p class="q"><b class="sid">4.1</b> Kolik kříd je v jedné menší krabičce?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>3 větší krabičky mají 3 · 10 = 30 kříd.</li><li hidden>Těch 30 kříd je v 5 menších krabičkách: 30 : 5 = 6 kříd.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>6 kříd</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:4.2">
+<p class="q"><b class="sid">4.2</b> Kolik je všech větších krabiček?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik kříd je v menších krabičkách dohromady?</p>
+<div class="sol" hidden><ol><li hidden>V menších krabičkách je 5 · 6 = 30 kříd.</li><li hidden>Ve větších: 300 − 30 = 270 kříd.</li><li hidden>270 : 10 = 27 větších krabiček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>27 větších krabiček</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-5" data-tags="posloupnosti-a-vzory as">
+<h3><span class="num">Úloha 5</span><span class="pts">3 b.</span><span class="tag">posloupnosti a vzory</span><span class="tag">čas</span></h3>
+<p class="intro">Displej byl zapnutý 10 hodin. Na počátku ukázal 51 436 a každou sekundu číslo o 1 větší. Zelená jsou čísla, která čteme zleva i zprava stejně (např. 62 526).</p>
+<div class="sub" data-key="2022C:5.1">
+<p class="q"><b class="sid">5.1</b> Nejmenší zelené číslo.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Hledej pětimístné „zrcadlové“ číslo od 51 436 výš.</p>
+<div class="sol" hidden><ol><li hidden>Číslo začínající 51 a končící 15: 51?15. Prostřední číslice libovolná.</li><li hidden>51 415 je menší než 51 436 (už zmizelo). Další je 51 515.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>51 515</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:5.2">
+<p class="q"><b class="sid">5.2</b> Největší zelené číslo.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik sekund je 10 hodin? Jaké číslo bude na konci?</p>
+<div class="sol" hidden><ol><li hidden>10 hodin = 10 · 3 600 = 36 000 sekund.</li><li hidden>Poslední zobrazené číslo je 51 436 + 36 000 − 1 = 87 435 (první číslo je v čase 0).</li><li hidden>Hledáme největší zrcadlové číslo, které není větší než 87 435: 87 ?78, tedy 87 378 (87 478 už je větší).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>87 378</b></p>
+<p class="tip">⭐ Zrcadlové číslo 87 x 78: první dvě číslice 87 se zopakují pozpátku na konci (78), uprostřed je jedna číslice x.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-6" data-tags="zlomky slovn-lohy">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">zlomky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">V pondělí chyběla <span class="fr"><span>1</span><span>6</span></span> žáků školy, v úterý <span class="fr"><span>1</span><span>4</span></span>. V pátek byla ve škole jen <span class="fr"><span>1</span><span>3</span></span> žáků, tedy 80 žáků. Ostatní byli nemocní.</p>
+<div class="sub" data-key="2022C:6.1">
+<p class="q"><b class="sid">6.1</b> Kolik žáků měla škola?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden><span class="fr"><span>1</span><span>3</span></span> žáků je 80, tedy celá škola je 3 · 80 = 240 žáků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>240 žáků</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:6.2">
+<p class="q"><b class="sid">6.2</b> Kolik žáků bylo v pondělí ve škole?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Chyběla <span class="fr"><span>1</span><span>6</span></span>: 240 : 6 = 40 žáků.</li><li hidden>Ve škole bylo 240 − 40 = 200 žáků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>200 žáků</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:6.3">
+<p class="q"><b class="sid">6.3</b> O kolik nemocných žáků bylo v pátek více než v úterý?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik žáků bylo nemocných v pátek, když ve škole je třetina?</p>
+<div class="sol" hidden><ol><li hidden>V úterý nemocných: 240 : 4 = 60.</li><li hidden>V pátek ve škole 80, nemocných 240 − 80 = 160.</li><li hidden>160 − 60 = 100.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>o 100 žáků</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<div class="sub" data-key="2022C:7.1">
+<p class="q"><b class="sid">7.1</b> K je vrchol trojúhelníku KLM. K, L, M leží na kružnici se středem S. Druhý vrchol leží na přímce q (prochází K), třetí na přímce s, která prochází S a je kolmá k q. Sestrojte L, M. Najděte všechna řešení.</p>
+<img class="fig" src="../img/2022C_7-1.png" alt="Obrázek 7.1" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nakresli kružnici se středem S a bodem K.</p>
+<div class="sol" hidden><ol><li hidden>Kružítko do S, poloměr SK: nakreslíme kružnici, na které leží všechny vrcholy.</li><li hidden>Druhý vrchol na přímce q: kružnice protne q v bodě K a ještě v druhém bodě, to je <b>L</b>.</li><li hidden>Přímka s: kolmice k q vedená bodem S (trojúhelník s pravým úhlem, nebo kružítko). Protne kružnici ve dvou bodech <b>M₁</b> a <b>M₂</b>.</li><li hidden>Trojúhelníky KLM₁ a KLM₂ jsou dvě řešení.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2022C_7-1k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>2 řešení</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:7.2">
+<p class="q"><b class="sid">7.2</b> A je vrchol obdélníku ABCD. Bod X leží uvnitř strany AB. Vrchol C leží na přímce c, jeden ze zbývajících vrcholů na přímce p. Sestrojte B, C, D. Najděte všechna řešení.</p>
+<img class="fig" src="../img/2022C_7-2.png" alt="Obrázek 7.2" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Přímka AX je přímka AB. Na p může ležet B, nebo D.</p>
+<div class="sol" hidden><ol><li hidden>Přímka AX je přímka, na které leží strana AB.</li><li hidden><b>1. řešení (B na p):</b> B je průsečík přímky AX a přímky p. Kolmice na AB v bodě B protne přímku c v bodě C. D doplníme (kolmice v A a rovnoběžka s AB bodem C).</li><li hidden><b>2. řešení (D na p):</b> kolmice na AB v bodě A protne p v bodě D. Rovnoběžka s AB bodem D protne c v bodě C. Kolmice na AB bodem C protne přímku AB v bodě B.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2022C_7-2k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>2 řešení</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-8" data-tags="grafy-a-tabulky zlomky">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">grafy a tabulky</span><span class="tag">zlomky</span></h3>
+<p class="intro">Graf ukazuje počty zakoupených, vzrostlých a prodaných rostlin čtyř druhů.</p>
+<img class="fig" src="../img/2022C_8.png" alt="Obrázek k úloze 8" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z grafu (zakoupené / vzrostlé / prodané): A 14 / 12 / 7, B 9 / 9 / 9, C 8 / 8 / 4, D 11 / 8 / 8.</li></ul></details>
+<div class="sub" data-key="2022C:8.1">
+<p class="q"><b class="sid">8.1</b> Zahrádkáři zůstalo 9 neprodaných vzrostlých rostlin.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Vzrostlé − prodané: A 12 − 7 = 5, B 0, C 8 − 4 = 4, D 0.</li><li hidden>5 + 4 = 9 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:8.2">
+<p class="q"><b class="sid">8.2</b> Zakoupil o polovinu více kusů, než jich prodal.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej všechny zakoupené a všechny prodané.</p>
+<div class="sol" hidden><ol><li hidden>Zakoupil 14 + 9 + 8 + 11 = 42, prodal 7 + 9 + 4 + 8 = 28.</li><li hidden>Polovina z 28 je 14 a 28 + 14 = 42 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:8.3">
+<p class="q"><b class="sid">8.3</b> Prodal všechny zakoupené kusy jen u jednoho druhu.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Zakoupené = prodané jen u druhu B (9 = 9). U ostatních je prodaných méně.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-9" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Král rozdělil hrušky mezi tři rytíře. Druhý dostal o 24 víc než první, třetí dvakrát víc než první. Druhý a třetí dohromady šestkrát víc než první.</p>
+<div class="sub" data-key="2022C:9">
+<p class="q"><b class="sid">9</b> Kolik hrušek rozdělil? (A 36, B 42, C 48, D 56, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 První = 1 díl. Co je druhý a třetí v dílech?</p>
+<div class="sol" hidden><ol><li hidden>První = 1 díl, třetí = 2 díly, druhý = 1 díl + 24.</li><li hidden>Druhý + třetí = 1 díl + 24 + 2 díly = 3 díly + 24. To je 6 dílů.</li><li hidden>Takže 3 díly = 24, 1 díl = 8.</li><li hidden>První 8, druhý 32, třetí 16: celkem 8 + 32 + 16 = 56.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 56</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-10" data-tags="geometrie obsah">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span></h3>
+<p class="intro">Obdélník se skládá z bílého čtverce o obsahu 120 cm² a dvou menších bílých čtverců. V každém je tmavý čtverec, jehož vrcholy dělí strany na poloviny.</p>
+<img class="fig" src="../img/2022C_10.png" alt="Obrázek k úloze 10" loading="lazy">
+<div class="sub" data-key="2022C:10">
+<p class="q"><b class="sid">10</b> Celkový obsah tří tmavých čtverců? (A 60, B 75, C 90, D 105, E 120 cm²)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Jakou část bílého čtverce zabírá tmavý?</p>
+<div class="sol" hidden><ol><li hidden>Tmavý čtverec zabírá vždy <b>polovinu</b> bílého (čtyři rohy dohromady dávají druhou polovinu).</li><li hidden>Malé bílé čtverce mají stranu poloviční než velký: obsah <span class="fr"><span>1</span><span>4</span></span> z 120 = 30 cm² každý.</li><li hidden>Bílé dohromady: 120 + 30 + 30 = 180 cm².</li><li hidden>Tmavé: 180 : 2 = 90 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 90 cm²</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-11" data-tags="geometrie obsah">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span></h3>
+<p class="intro">Ve čtvercové síti jsou obdélníky s vrcholy v mřížových bodech. Kratší strana má 9 cm a obsahuje 10 mřížových bodů. Nejmenší čtverec má obsah 1 cm².</p>
+<img class="fig" src="../img/2022C_11.png" alt="Obrázek k úloze 11" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Strana délky <b>n</b> cm obsahuje <b>n + 1</b> bodů (body jsou na koncích každého centimetru).</li></ul></details>
+<div class="sub" data-key="2022C:11">
+<p class="q"><b class="sid">11</b> První obdélník má 120 mřížových bodů. Jaký je jeho obsah? (A 90, B 99, C 108, D 120, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik bodů je v jedné řadě delší strany?</p>
+<div class="sol" hidden><ol><li hidden>V řadě podél kratší strany je 10 bodů, těch řad je tedy 120 : 10 = 12.</li><li hidden>Delší strana má 12 bodů, tedy 12 − 1 = 11 cm.</li><li hidden>Obsah: 9 · 11 = 99 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 99 cm²</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:12">
+<p class="q"><b class="sid">12</b> Obvod druhého obdélníku je 120 cm (kratší strana opět 9 cm). Kolik má mřížových bodů? (A 500, B 510, C 520, D 530, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív zjisti délku delší strany z obvodu.</p>
+<div class="sol" hidden><ol><li hidden>Obvod 120 cm, takže součet dvou sousedních stran je 60 cm. Delší strana: 60 − 9 = 51 cm.</li><li hidden>Delší strana má 51 + 1 = 52 bodů.</li><li hidden>Všech bodů: 10 · 52 = 520.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 520</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-13" data-tags="prostorov-p-edstavivost">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">prostorová představivost</span></h3>
+<p class="intro">Těleso se lepí podle návodu (pohled zepředu a zprava). Podle návodu lze některé kostky vynechat. Určete největší možný počet kostek.</p>
+<img class="fig" src="../img/2022C_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li><b>Trik:</b> jde o to, kolik míst v tělese „povolují“ oba pohledy. V každém patře (řádku) se počty zakreslených čtverečků v pohledu zepředu a zprava vynásobí: tolik kostek se může vejít do patra. Součet přes všechna patra je největší počet kostek.</li><li>V obou obrázcích má pohled zepředu (písmeno L) v pěti patrech zdola nahoru počty čtverečků 3, 1, 1, 1, 1.</li></ul></details>
+<div class="sub" data-key="2022C:13.1">
+<p class="q"><b class="sid">13.1</b> Návod 13.1 (zprava je tvar F)</p>
+<img class="fig" src="../img/2022C_13.png" alt="Obrázek 13.1" loading="lazy">
+<div class="ctrl"><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pohled zprava (F) má zdola nahoru počty 1, 1, 3, 1, 3.</li><li hidden>Zepředu 3, 1, 1, 1, 1.</li><li hidden>Součin v patrech: 3·1 + 1·1 + 1·3 + 1·1 + 1·3 = 3 + 1 + 3 + 1 + 3 = 11.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) 11 krychliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:13.2">
+<p class="q"><b class="sid">13.2</b> Návod 13.2 (zprava je tvar H)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pohled zprava (H) má zdola nahoru počty 2, 2, 3, 2, 2.</li><li hidden>Součiny: 3·2 + 1·2 + 1·3 + 1·2 + 1·2 = 6 + 2 + 3 + 2 + 2 = 15.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 15 krychliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:13.3">
+<p class="q"><b class="sid">13.3</b> Návod 13.3 (zprava je tvar J)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pohled zprava (J) má zdola nahoru počty 3, 2, 1, 1, 1.</li><li hidden>Součiny: 3·3 + 1·2 + 1·1 + 1·1 + 1·1 = 9 + 2 + 1 + 1 + 1 = 14.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 14 krychliček</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2022C-14" data-tags="posloupnosti-a-vzory">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">posloupnosti a vzory</span></h3>
+<p class="intro">Obrazec: na vodorovné přímce je několik stejně vzdálených černých puntíků. Každým vedeme dvě šikmé přímky (rovnoběžky s prvními dvěma). Všechny průsečíky jsou černé puntíky a vedeme jimi vodorovné přímky. Na spodní vodorovné přímce jsou nově vzniklé průsečíky bílé puntíky.</p>
+<img class="fig" src="../img/2022C_14.png" alt="Obrázek k úloze 14" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Když je na přímce <b>n</b> černých puntíků: vodorovných přímek je <b>2n − 1</b>, v jednotlivých přímkách je 1, 2, 3, …, n, …, 3, 2, 1 černých puntíků, tedy celkem <b>n · n</b> černých puntíků. Na spodní přímce je <b>2n − 2</b> bílých puntíků.</li><li>Zkus si to na obrázku: pro n = 2: 3 přímky, 1 + 2 + 1 = 4 černé puntíky, 2 bílé. Pro n = 3: 5 přímek, 1 + 2 + 3 + 2 + 1 = 9 černých, 4 bílé.</li></ul></details>
+<div class="sub" data-key="2022C:14.1">
+<p class="q"><b class="sid">14.1</b> Obrazec má 36 černých puntíků. Kolik je vodorovných přímek?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>36 = 6 · 6, takže n = 6.</li><li hidden>Vodorovných přímek: 2 · 6 − 1 = 11.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>11 přímek</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:14.2">
+<p class="q"><b class="sid">14.2</b> Obrazec má 49 vodorovných přímek. Kolik je bílých puntíků na spodní přímce?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Z 2n − 1 = 49 zjisti n.</p>
+<div class="sol" hidden><ol><li hidden>2n − 1 = 49, 2n = 50, n = 25.</li><li hidden>Bílých puntíků: 2 · 25 − 2 = 48.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>48 bílých puntíků</b></p>
+</div></div></div>
+<div class="sub" data-key="2022C:14.3">
+<p class="q"><b class="sid">14.3</b> Spodní přímka má 64 bílých puntíků. Kolik je černých puntíků?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>2n − 2 = 64, 2n = 66, n = 33.</li><li hidden>Černých puntíků: 33 · 33 = 1 089.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 089 černých puntíků</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2022B.html">← 2022 – varianta B</a><a href="2022D.html">2022 – varianta D →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

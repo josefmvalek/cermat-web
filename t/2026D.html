@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 – 2. náhradní termín (D) – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2026 – 2. náhradní termín (D)">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2026 – 2. náhradní termín (D)</h1><p class="src">Zdroj: M5D_2026_TS.pdf + M5D_2026_KSR.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2026D-1" data-task="2026D-1">1</a><a href="#u2026D-2" data-task="2026D-2">2</a><a href="#u2026D-3" data-task="2026D-3">3</a><a href="#u2026D-4" data-task="2026D-4">4</a><a href="#u2026D-5" data-task="2026D-5">5</a><a href="#u2026D-6" data-task="2026D-6">6</a><a href="#u2026D-7" data-task="2026D-7">7</a><a href="#u2026D-8" data-task="2026D-8">8</a><a href="#u2026D-9" data-task="2026D-9">9</a><a href="#u2026D-10" data-task="2026D-10">10</a><a href="#u2026D-11" data-task="2026D-11">11</a><a href="#u2026D-12" data-task="2026D-12">12</a><a href="#u2026D-13" data-task="2026D-13">13</a><a href="#u2026D-14" data-task="2026D-14">14</a></div></div>
+<section class="task" id="u2026D-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2026D:1.1">
+<p class="q"><b class="sid">1.1</b> Vypočtěte: (8 · 3 + 7 · 4) : 2 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 V závorce nejdřív násobení.</p>
+<div class="sol" hidden><ol><li hidden>V závorce: 8 · 3 = 24 a 7 · 4 = 28, 24 + 28 = 52.</li><li hidden>52 : 2 = 26.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>26</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:1.2">
+<p class="q"><b class="sid">1.2</b> Vypočtěte: 300 − (4 + 13 · 4) + 4 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Začni závorkou, v ní násobení před sčítáním.</p>
+<div class="sol" hidden><ol><li hidden>Závorka: 13 · 4 = 52, 4 + 52 = 56.</li><li hidden>300 − 56 = 244.</li><li hidden>244 + 4 = 248.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>248</b></p>
+<p class="tip">⭐ Pozor: + 4 na konci se přičítá až po odečtení závorky.</p>
+</div></div></div>
+<div class="sub" data-key="2026D:1.3">
+<p class="q"><b class="sid">1.3</b> Vypočtěte: 20 · 210 − 6 020 : 20 + 5 · 60 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív všechna násobení a dělení, potom zleva doprava sčítání a odčítání.</p>
+<div class="sol" hidden><ol><li hidden>20 · 210 = 4 200.</li><li hidden>6 020 : 20 = 301 (6 000 : 20 = 300 a 20 : 20 = 1).</li><li hidden>5 · 60 = 300.</li><li hidden>4 200 − 301 + 300 = 3 899 + 300 = 4 199.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>4 199</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-2" data-tags="jednotky slovn-lohy">
+<h3><span class="num">Úloha 2</span><span class="pts">3 b.</span><span class="tag">jednotky</span><span class="tag">slovní úlohy</span></h3>
+<div class="sub" data-key="2026D:2.1">
+<p class="q"><b class="sid">2.1</b> O kolik centimetrů je jedna pětina metru delší než 80 milimetrů?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Převeď obě délky na centimetry.</p>
+<div class="sol" hidden><ol><li hidden>1 m = 100 cm, pětina: 100 : 5 = 20 cm.</li><li hidden>80 mm = 8 cm (10 mm = 1 cm).</li><li hidden>20 − 8 = 12 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>o 12 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:2.2">
+<p class="q"><b class="sid">2.2</b> Pět stejných krabiček váží dohromady o 50 g méně než závaží 1 kg. Vypočtěte hmotnost jedné krabičky v gramech.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik gramů váží 5 krabiček?</p>
+<div class="sol" hidden><ol><li hidden>1 kg = 1 000 g. Pět krabiček: 1 000 − 50 = 950 g.</li><li hidden>Jedna krabička: 950 : 5 = 190 g.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>190 g</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-3" data-tags="slovn-lohy zlomky jednotky">
+<h3><span class="num">Úloha 3</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">zlomky</span><span class="tag">jednotky</span></h3>
+<p class="intro">V pekárně pečou vánočky: malé ze 3 pramenů těsta, střední z 6 a velké z 9 pramenů. Každý pramen váží 200 g.</p>
+<div class="sub" data-key="2026D:3.1">
+<p class="q"><b class="sid">3.1</b> Včera upekli vánočky z 8 400 g těsta: 2 velké, 2 střední a zbytek malé. Kolik vánoček upekli?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik pramenů se dá udělat z 8 400 g?</p>
+<div class="sol" hidden><ol><li hidden>Počet pramenů: 8 400 : 200 = 42.</li><li hidden>2 velké = 2 · 9 = 18 pramenů, 2 střední = 2 · 6 = 12 pramenů.</li><li hidden>Na malé zbylo 42 − 18 − 12 = 12 pramenů, to jsou 12 : 3 = 4 malé vánočky.</li><li hidden>Celkem 2 + 2 + 4 = 8 vánoček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>8 vánoček</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:3.2">
+<p class="q"><b class="sid">3.2</b> Objednávka 36 vánoček: čtvrtina malých, třetina velkých, zbytek středních. Určete v kg hmotnost těsta.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív spočítej, kolik je kterých vánoček.</p>
+<div class="sol" hidden><ol><li hidden>Malé: 36 : 4 = 9. Velké: 36 : 3 = 12. Střední: 36 − 9 − 12 = 15.</li><li hidden>Prameny: 9 · 3 + 12 · 9 + 15 · 6 = 27 + 108 + 90 = 225.</li><li hidden>Těsto: 225 · 200 g = 45 000 g = 45 kg. <span class="bars"><span class="br"><span class="bl">Malé</span><span class="u" style="background:#4f86f7">3 ks</span><span class="u" style="background:#4f86f7">3 ks</span><span class="u" style="background:#4f86f7">3 ks</span></span><span class="br"><span class="bl">Velké</span><span class="u" style="background:#f2a541">3 ks</span><span class="u" style="background:#f2a541">3 ks</span><span class="u" style="background:#f2a541">3 ks</span><span class="u" style="background:#f2a541">3 ks</span></span><span class="br"><span class="bl">Střední</span><span class="u" style="background:#43b581">3 ks</span><span class="u" style="background:#43b581">3 ks</span><span class="u" style="background:#43b581">3 ks</span><span class="u" style="background:#43b581">3 ks</span><span class="u" style="background:#43b581">3 ks</span></span></span></li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>45 kg</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-4" data-tags="geometrie obsah obvod">
+<h3><span class="num">Úloha 4</span><span class="pts">5 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span><span class="tag">obvod</span></h3>
+<p class="intro">Ve čtvercové síti je čtyřúhelník (vlevo) a sedmiúhelník (vpravo). Vrcholy leží v mřížových bodech. Čtvereček má stranu 1 cm a obsah 1 cm².</p>
+<img class="fig" src="../img/2026D_4.png" alt="Obrázek k úloze 4" loading="lazy">
+<div class="sub" data-key="2026D:4.1">
+<p class="q"><b class="sid">4.1</b> Vypočtěte v cm² obsah čtyřúhelníku.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Obklop čtyřúhelník obdélníkem a odečti trojúhelníky okolo.</p>
+<div class="sol" hidden><ol><li hidden>Obklopíme ho čtvercem 6 × 6 = 36 čtverečků.</li><li hidden>Okolo jsou 3 trojúhelníky (každý je polovina obdélníku): vlevo 2 × 6 → 6, vpravo nahoře 4 × 4 → 8, vpravo dole 4 × 2 → 4.</li><li hidden>Dohromady 6 + 8 + 4 = 18.</li><li hidden>Čtyřúhelník: 36 − 18 = 18 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>18 cm²</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:4.2">
+<p class="q"><b class="sid">4.2</b> Vypočtěte v cm² obsah sedmiúhelníku.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/6)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Stejný trik jako v 4.1. Zářez nahoře rozděl na dva trojúhelníky.</p>
+<div class="sol" hidden><ol><li hidden>Obklopíme ho obdélníkem 5 × 6 = 30 čtverečků.</li><li hidden>Vlevo: trojúhelník, polovina 2 × 6 → 6.</li><li hidden>Vpravo nahoře je zářez. Rozdělíme ho na trojúhelník u pravé strany (strana 4, výška 3 → 4 · 3 : 2 = 6) a malý trojúhelník nahoře (strana 1, výška 1 → 0,5).</li><li hidden>Dole: trojúhelníček se stranou 3 a výškou 1 → 1,5.</li><li hidden>Dohromady 6 + 6 + 0,5 + 1,5 = 14.</li><li hidden>Sedmiúhelník: 30 − 14 = 16 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>16 cm²</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:4.3">
+<p class="q"><b class="sid">4.3</b> Vypočtěte v cm, o kolik se liší obvod čtyřúhelníku a obvod sedmiúhelníku.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Šikmé strany neumíme změřit, ale můžeme je spárovat se stejně šikmými stranami druhého obrazce.</p>
+<div class="sol" hidden><ol><li hidden>Levé strany jsou stejné (obě jdou 2 vpravo a 6 dolů).</li><li hidden>Šikmá strana čtyřúhelníku vpravo (4 úhlopříčky čtverečku) = v sedmiúhelníku 3 úhlopříčky + 1 úhlopříčka dole.</li><li hidden>Spodní strana čtyřúhelníku (4 vpravo, 2 nahoru) = dvě strany sedmiúhelníku „2 a 1“ (nahoře a dole).</li><li hidden>Zbývá: čtyřúhelník má nahoře 2 cm. Sedmiúhelník má nahoře 4 cm a vpravo svislou stranu 2 cm, celkem 6 cm.</li><li hidden>Rozdíl: 6 − 2 = 4 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>o 4 cm</b></p>
+<p class="tip">⭐ Stejně šikmé úsečky (stejný počet čtverečků doprava a nahoru) jsou stejně dlouhé.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-5" data-tags="geometrie obvod">
+<h3><span class="num">Úloha 5</span><span class="pts">3 b.</span><span class="tag">geometrie</span><span class="tag">obvod</span></h3>
+<p class="intro">Obdélník ABCD je složen z bílého a šedého obdélníku. Obvod ABCD je 68 cm, strana BC je 10 cm. Obvod šedého obdélníku je o 12 cm větší než obvod bílého.</p>
+<img class="fig" src="../img/2026D_5.png" alt="Obrázek k úloze 5" loading="lazy">
+<div class="sub" data-key="2026D:5.1">
+<p class="q"><b class="sid">5.1</b> Vypočtěte v cm délku strany AB.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Obvod = 2 · AB + 2 · BC.</p>
+<div class="sol" hidden><ol><li hidden>Dvě strany BC a AD: 2 · 10 = 20 cm.</li><li hidden>Na AB a CD zbývá 68 − 20 = 48 cm.</li><li hidden>AB = 48 : 2 = 24 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>24 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:5.2">
+<p class="q"><b class="sid">5.2</b> Vypočtěte v cm obvod šedého obdélníku.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Oba obdélníky mají stejnou výšku 10 cm. Čím se tedy liší jejich obvody?</p>
+<div class="sol" hidden><ol><li hidden>Výška je u obou 10 cm. Obvody se liší jen šířkami, a to dvakrát (nahoře a dole).</li><li hidden>2 × (rozdíl šířek) = 12 cm, rozdíl šířek = 6 cm.</li><li hidden>Šířky dohromady 24 cm a šedá je o 6 cm delší: bílá (24 − 6) : 2 = 9 cm, šedá 15 cm.</li><li hidden>Obvod šedého: 2 · 15 + 2 · 10 = 50 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>50 cm</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-6" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Spolek daroval velké a malé balíčky sušenek. Malý obsahuje 6 sušenek, velký 10. Celkem bylo 264 sušenek.</p>
+<div class="sub" data-key="2026D:6.1">
+<p class="q"><b class="sid">6.1</b> Dopoledne se rozdalo 15 balíčků, velkých o polovinu více než malých. Kolik sušenek zbylo na odpoledne?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 „O polovinu více“: malé 2 díly, velké 3 díly.</p>
+<div class="sol" hidden><ol><li hidden><span class="bars"><span class="br"><span class="bl">malé</span><span class="u" style="background:#4f86f7"></span><span class="u" style="background:#4f86f7"></span></span><span class="br"><span class="bl">velké</span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span></span></span> 5 dílů = 15 balíčků, 1 díl = 3.</li><li hidden>Malých 2 · 3 = 6, velkých 3 · 3 = 9.</li><li hidden>Sušenek rozdali 6 · 6 + 9 · 10 = 36 + 90 = 126.</li><li hidden>Zbylo 264 − 126 = 138 sušenek.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>138 sušenek</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:6.2">
+<p class="q"><b class="sid">6.2</b> Všech balíčků bylo 32. Kolik z nich bylo velkých?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Co kdyby všech 32 balíčků bylo malých?</p>
+<div class="sol" hidden><ol><li hidden>Kdyby všechny byly malé: 32 · 6 = 192 sušenek.</li><li hidden>Chybí 264 − 192 = 72 sušenek.</li><li hidden>Velký balíček má o 4 víc než malý. 72 : 4 = 18.</li><li hidden>Velkých je 18 (malých 14). Zkouška: 18 · 10 + 14 · 6 = 180 + 84 = 264 ✔</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>18 velkých balíčků</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<div class="sub" data-key="2026D:7.1">
+<p class="q"><b class="sid">7.1</b> V rovině leží body A, B, D. Trojúhelník ABC má strany AB a AC stejně dlouhé. Trojúhelník BCD má strany BD a CD stejně dlouhé. Úsečka BC je společná strana. Sestrojte vrchol C a oba trojúhelníky.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Body, které mají od A stejnou vzdálenost jako B, leží na kružnici.</p>
+<div class="sol" hidden><ol><li hidden>AC = AB: bod C leží na kružnici se středem A a poloměrem AB.</li><li hidden>CD = BD: bod C leží na kružnici se středem D a poloměrem DB.</li><li hidden>Obě kružnice procházejí bodem B. Jejich druhý průsečík je <b>C</b>.</li><li hidden>Narýsujeme trojúhelníky ABC a BCD.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2026D_7-1k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>vrchol C (viz obrázek)</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:7.2">
+<p class="q"><b class="sid">7.2</b> V rovině leží bod L a přímka p. L je vrchol čtverce KLMN. Přímka p je kolmá ke straně LM a protíná ji v jejím středu P. Sestrojte P, K, M, N. Najděte všechna řešení.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Strana LM je kolmá na p a prochází bodem L.</p>
+<div class="sol" hidden><ol><li hidden>Z bodu L vedeme kolmici k přímce p. Průsečík je <b>P</b>.</li><li hidden>P je střed LM: prodloužíme LP za P o stejnou délku → <b>M</b>.</li><li hidden>V bodech L a M vedeme kolmice k LM a naneseme na ně délku LM. Lze to udělat na obě strany.</li><li hidden>Dostaneme 2 čtverce: K₁LMN₁ a K₂LMN₂.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2026D_7-2k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>2 řešení (viz obrázek)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-8" data-tags="grafy-a-tabulky slovn-lohy">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">grafy a tabulky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Pavle je 17 let. Od 12 let si v den narozenin zapisuje výšku. V grafu jsou tři výšky, tři chybí. Od 12. do 15. narozenin rostla každý rok o stejný počet cm. Za dva roky od 13. do 15. narozenin vyrostla o polovinu více než za další dva roky (od 15. do 17.).</p>
+<img class="fig" src="../img/2026D_8.png" alt="Obrázek k úloze 8" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z grafu: 13 let 163 cm, 15 let 169 cm, 16 let 171 cm.</li><li>Od 13 do 15 let (2 roky) vyrostla 6 cm, tedy 3 cm za rok. Ve 12 letech 160 cm, ve 14 letech 166 cm.</li><li>6 cm je „o polovinu více“ než růst od 15 do 17: <span class="bars"><span class="br"><span class="bl">13–15 let</span><span class="u" style="background:#4f86f7"></span><span class="u" style="background:#4f86f7"></span><span class="u" style="background:#4f86f7"></span></span><span class="br"><span class="bl">15–17 let</span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span></span></span> 3 díly = 6 cm, 1 díl = 2 cm. Od 15 do 17 vyrostla 4 cm, v 17 letech měří 173 cm.</li></ul></details>
+<div class="sub" data-key="2026D:8.1">
+<p class="q"><b class="sid">8.1</b> V den 14. narozenin měřila Pavla 167 cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Ve 14 letech: 163 + 3 = 166 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:8.2">
+<p class="q"><b class="sid">8.2</b> Od 16. do 17. narozenin vyrostla Pavla o 1 cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>173 − 171 = 2 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:8.3">
+<p class="q"><b class="sid">8.3</b> Od 12. do 17. narozenin vyrostla Pavla celkem o 12 cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>173 − 160 = 13 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-9" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Lucka si myslela kladné číslo menší než 100. Jakub hádal 15, Lukáš 87. Lucka řekla: „Kdyby jeden z vás přičetl ke svému číslu 5, druhý od svého odečetl 3 a výsledky jste sečetli, dostanete dvojnásobek mého čísla.“ Vyhrál ten, jehož číslo bylo blíž.</p>
+<div class="sub" data-key="2026D:9">
+<p class="q"><b class="sid">9</b> O kolik se vítězovo číslo lišilo od Lucčina? A) 35 B) 34 C) 33 D) 32 E) 31</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Ať je to kdokoli, sečtou 15 + 87 a ještě + 5 − 3.</p>
+<div class="sol" hidden><ol><li hidden>Součet: 15 + 87 + 5 − 3 = 104 (nezáleží na tom, kdo přičítá a kdo odečítá).</li><li hidden>Dvojnásobek Lucčina čísla je 104, Lucčino číslo je 52.</li><li hidden>Jakub: 52 − 15 = 37. Lukáš: 87 − 52 = 35. Blíž je Lukáš.</li><li hidden>Liší se o 35.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) o 35</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-10" data-tags="slovn-lohy obvod zlomky">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span><span class="tag">obvod</span><span class="tag">zlomky</span></h3>
+<p class="intro">Pozemek má tvar obdélníku, jehož jedna strana je o třetinu delší než sousední. Bára obešla pozemek stejnými kroky, delší stranu přešla 120 kroky.</p>
+<div class="sub" data-key="2026D:10">
+<p class="q"><b class="sid">10</b> Kolika kroky obešla Bára celý pozemek? A) 300 B) 320 C) 360 D) 400 E) 420</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kratší strana = 3 díly, delší = 3 díly + třetina = 4 díly.</p>
+<div class="sol" hidden><ol><li hidden><span class="bars"><span class="br"><span class="bl">kratší</span><span class="u" style="background:#4f86f7"></span><span class="u" style="background:#4f86f7"></span><span class="u" style="background:#4f86f7"></span></span><span class="br"><span class="bl">delší</span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span><span class="u" style="background:#f2a541"></span></span></span> Delší strana = 4 díly = 120 kroků, 1 díl = 30.</li><li hidden>Kratší strana = 3 · 30 = 90 kroků.</li><li hidden>Obvod: 2 · 120 + 2 · 90 = 240 + 180 = 420 kroků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 420 kroky</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-11" data-tags="prostorov-p-edstavivost">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">prostorová představivost</span></h3>
+<p class="intro">Ze stejných krychliček s tečkou na každé stěně jsme slepili 5 těles, každé ze 6 krychliček.</p>
+<img class="fig" src="../img/2026D_11.png" alt="Obrázek k úloze 11" loading="lazy">
+<div class="sub" data-key="2026D:11">
+<p class="q"><b class="sid">11</b> Které těleso má na povrchu nejvíce teček (díváme se ze všech stran i zespodu)?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kde se dvě krychličky dotýkají, schovají se 2 tečky.</p>
+<div class="sol" hidden><ol><li hidden>6 krychliček má celkem 6 · 6 = 36 teček. Každý slepený styk schová 2 tečky.</li><li hidden>Nejvíc teček má těleso s nejmenším počtem styků.</li><li hidden>D: řada 4 krychliček (3 styky), jedna vpředu (1 styk), jedna nahoře (1 styk) = 5 styků → 36 − 10 = 26 teček.</li><li hidden>Ostatní tělesa mají někde 4 krychličky ve čtverci 2 × 2, takže mají alespoň 6 styků → nejvýš 24 teček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) těleso D</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-12" data-tags="zlomky slovn-lohy">
+<h3><span class="num">Úloha 12</span><span class="pts">2 b.</span><span class="tag">zlomky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">První hod oštěpem měřil 700 cm. Druhý byl o desetinu delší než první, třetí o desetinu kratší než druhý.</p>
+<div class="sub" data-key="2026D:12">
+<p class="q"><b class="sid">12</b> Jak se lišil třetí hod od prvního? A) o 77 cm kratší B) o 7 cm kratší C) stejně D) o 7 cm delší E) o 63 cm delší</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Pozor, desetina druhého hodu je jiná než desetina prvního.</p>
+<div class="sol" hidden><ol><li hidden>Desetina z 700 je 70. Druhý hod: 700 + 70 = 770 cm.</li><li hidden>Desetina ze 770 je 77. Třetí hod: 770 − 77 = 693 cm.</li><li hidden>700 − 693 = 7. Třetí je o 7 cm kratší.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) o 7 cm kratší než první</b></p>
+<p class="tip">⭐ „O desetinu víc“ a pak „o desetinu míň“ nevrátí původní číslo – pokaždé se počítá z jiného čísla.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-13" data-tags="logika-a-kombinatorika po-t-n">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">logika a kombinatorika</span><span class="tag">počítání</span></h3>
+<p class="intro">V bílém čtverci je součet čísel v šedých kroužcích. V bílém trojúhelníku je jejich rozdíl (horní − spodní). Možnosti: A) 1 B) 3 C) 5 D) 7 E) 9 F) 10</p>
+<img class="fig" src="../img/2026D_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<div class="sub" data-key="2026D:13.1">
+<p class="q"><b class="sid">13.1</b> Nahoře 16, ve čtverci 23. Co patří do trojúhelníku?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív dopočítej spodní kroužek.</p>
+<div class="sol" hidden><ol><li hidden>Spodní kroužek: 23 − 16 = 7.</li><li hidden>Trojúhelník: 16 − 7 = 9.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 9</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:13.2">
+<p class="q"><b class="sid">13.2</b> Ve čtverci 16, v trojúhelníku 14. Co je ve spodním kroužku?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Dvě čísla mají součet 16 a rozdíl 14.</p>
+<div class="sol" hidden><ol><li hidden>Součet 16, rozdíl 14. Odečteme rozdíl: 16 − 14 = 2, to jsou dvě stejná malá čísla.</li><li hidden>Spodní = 2 : 2 = 1 (horní 15). Zkouška: 15 + 1 = 16, 15 − 1 = 14 ✔</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) 1</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:13.3">
+<p class="q"><b class="sid">13.3</b> Ve čtverci 5, v trojúhelníku 5. Co je v horním kroužku?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Součet a rozdíl jsou stejné. Co to říká o spodním čísle?</p>
+<div class="sol" hidden><ol><li hidden>Horní + spodní = 5 a horní − spodní = 5. To jde jen tehdy, když spodní je 0.</li><li hidden>Horní = 5.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 5</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2026D-14" data-tags="logika-a-kombinatorika slovn-lohy">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">logika a kombinatorika</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Hra má 10 kol, hráč má na začátku 10 žetonů. Může odpovědět na 5 lehčích a 5 těžších otázek. V každém kole si může koupit 1 otázku za 1 žeton (nebo kolo vynechat). Správná lehčí otázka = 2 žetony, správná těžší = 3 žetony, chybná = nic.</p>
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Počítejme, o kolik se žetony změní (cena otázky už odečtená): správná lehčí <b>+1</b>, správná těžší <b>+2</b>, chybná <b>−1</b>, vynechané kolo <b>0</b>.</li></ul></details>
+<div class="sub" data-key="2026D:14.1">
+<p class="q"><b class="sid">14.1</b> Kolik nejvíce žetonů může mít hráč na konci hry?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejlepší je odpovědět na všechno správně.</p>
+<div class="sol" hidden><ol><li hidden>Všech 10 otázek správně: 5 · (+1) + 5 · (+2) = 15.</li><li hidden>10 + 15 = 25 žetonů.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>25 žetonů</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:14.2">
+<p class="q"><b class="sid">14.2</b> Hráč vynechal 1 kolo a za lehčí otázky získal o 3 žetony více než za těžší. Kolik žetonů měl na konci?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Za lehčí otázky získává po 2, za těžší po 3. Zkoušej malé počty.</p>
+<div class="sol" hidden><ol><li hidden>Za těžší získá 3, 6, 9… Za lehčí 2, 4, 6, 8, 10. Hledáme lehčí = těžší + 3.</li><li hidden>Těžší 3 (1 správná) a lehčí 6 (3 správné) ✔. Jiná možnost nejde.</li><li hidden>Koupil 9 otázek (9 žetonů) a získal 6 + 3 = 9 žetonů.</li><li hidden>Na konci: 10 − 9 + 9 = 10 žetonů.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>10 žetonů</b></p>
+</div></div></div>
+<div class="sub" data-key="2026D:14.3">
+<p class="q"><b class="sid">14.3</b> Hráč měl na konci 10 žetonů a měl co nejvíce chybných odpovědí. Kolikrát správně odpověděl na lehčí otázku? Uveďte všechna řešení.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Plusy za správné odpovědi musí přesně vyrovnat mínusy za chybné. A kol je jen 10.</p>
+<div class="sol" hidden><ol><li hidden>Konec = začátek, takže +1 za lehčí a +2 za těžší musí vyrovnat −1 za každou chybu.</li><li hidden>Chceme co nejvíc chyb, ale otázek je nejvýš 10. Zkoušíme:</li><li hidden>3 těžší správně (+6) a 6 chyb (−6) = 9 otázek ✔ · 2 lehčí + 2 těžší správně (+6) a 6 chyb = 10 otázek ✔</li><li hidden>7 chyb by potřebovalo +7, např. 1 lehčí + 3 těžší → 1 + 3 + 7 = 11 otázek, to je moc ✘. Víc než 6 chyb tedy nejde.</li><li hidden>Správných lehčích odpovědí: 0 nebo 2.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>ani jednou, nebo dvakrát</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2026C.html">← 2026 – 1. náhradní termín (C)</a><a href="2025A.html">2025 – 1. řádný termín (A) →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

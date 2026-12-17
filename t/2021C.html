@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021 – varianta C – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2021 – varianta C">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2021 – varianta C</h1><p class="src">Zdroj: M5C_2021_DT.pdf + M5C_2021_KLIC.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2021C-1" data-task="2021C-1">1</a><a href="#u2021C-2" data-task="2021C-2">2</a><a href="#u2021C-3" data-task="2021C-3">3</a><a href="#u2021C-4" data-task="2021C-4">4</a><a href="#u2021C-5" data-task="2021C-5">5</a><a href="#u2021C-6" data-task="2021C-6">6</a><a href="#u2021C-7" data-task="2021C-7">7</a><a href="#u2021C-8" data-task="2021C-8">8</a><a href="#u2021C-9" data-task="2021C-9">9</a><a href="#u2021C-11" data-task="2021C-11">11</a><a href="#u2021C-12" data-task="2021C-12">12</a><a href="#u2021C-13" data-task="2021C-13">13</a><a href="#u2021C-14" data-task="2021C-14">14</a></div></div>
+<section class="task" id="u2021C-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2021C:1.1">
+<p class="q"><b class="sid">1.1</b> 6 200 − 1 550 : 5 = ▢ + 10</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív dělení.</p>
+<div class="sol" hidden><ol><li hidden>1 550 : 5 = 310. Levá strana: 6 200 − 310 = 5 890.</li><li hidden>▢ + 10 = 5 890, takže ▢ = 5 880.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>5 880</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:1.2">
+<p class="q"><b class="sid">1.2</b> ▢ · 2 = 3 050 + 240 · 4</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej pravou stranu.</p>
+<div class="sol" hidden><ol><li hidden>240 · 4 = 960, 3 050 + 960 = 4 010.</li><li hidden>▢ · 2 = 4 010, ▢ = 4 010 : 2 = 2 005.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>2 005</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-2" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 2</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<div class="sub" data-key="2021C:2.1">
+<p class="q"><b class="sid">2.1</b> Myslím si celé číslo větší než 20 a menší než 25. Když k němu přičtu trojnásobek jiného celého čísla, dostanu 90. Které číslo si mohu myslet? Uveďte všechna řešení.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zkus 21, 22, 23, 24. Co zbude po odečtení od 90? Musí to jít dělit třemi.</p>
+<div class="sol" hidden><ol><li hidden>Zbytek po odečtení od 90 musí být trojnásobek, tedy dělitelný 3.</li><li hidden>90 − 21 = 69 = 3 · 23 ✔. 90 − 22 = 68 ✗. 90 − 23 = 67 ✗. 90 − 24 = 66 = 3 · 22 ✔.</li><li hidden>Mohu si myslet 21 nebo 24.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>21 nebo 24</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:2.2">
+<p class="q"><b class="sid">2.2</b> V míse je máslo 120 g, mouka a cukr. Dohromady váží půl kilogramu. Cukru je o 80 g méně než mouky. Kolik gramů mouky?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Půl kilogramu = 500 g. Kolik váží mouka + cukr?</p>
+<div class="sol" hidden><ol><li hidden>Mouka + cukr: 500 − 120 = 380 g.</li><li hidden>Kdyby cukr vážil stejně jako mouka, bylo by dohromady 380 + 80 = 460 g, tedy mouka 460 : 2 = 230 g.</li><li hidden>Cukr: 230 − 80 = 150 g, 230 + 150 = 380 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>230 g</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-3" data-tags="as slovn-lohy">
+<h3><span class="num">Úloha 3</span><span class="pts">4 b.</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Jana a Květa každá plavaly 25 bazénů stálým tempem. Jana uplavala 5 bazénů za 7 minut, Květa 10 bazénů za čtvrt hodiny.</p>
+<div class="sub" data-key="2021C:3.1">
+<p class="q"><b class="sid">3.1</b> O kolik sekund se lišily jejich časy po prvním bazénu?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej čas na 1 bazén v sekundách.</p>
+<div class="sol" hidden><ol><li hidden>Jana: 7 min = 420 s na 5 bazénů, 420 : 5 = 84 s na bazén.</li><li hidden>Květa: čtvrt hodiny = 15 min = 900 s na 10 bazénů, 900 : 10 = 90 s na bazén.</li><li hidden>90 − 84 = 6 s.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>o 6 sekund</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:3.2">
+<p class="q"><b class="sid">3.2</b> Za jak dlouho uplavala 25 bazénů pomalejší plavkyně?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pomalejší je Květa (90 s na bazén).</li><li hidden>25 · 90 = 2 250 s.</li><li hidden>2 250 : 60 = 37 zbytek 30, tedy 37 min 30 s.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>37 min 30 s</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-4" data-tags="slovn-lohy zlomky">
+<h3><span class="num">Úloha 4</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">zlomky</span></h3>
+<p class="intro">Lukáš vyhrál nad Matějem 20 kuliček, pak 14 ztratil. Karla měla 90 kuliček a rozdělila pětinu z nich rovným dílem mezi oba chlapce. Pak měli všichni tři stejně.</p>
+<div class="sub" data-key="2021C:4.1">
+<p class="q"><b class="sid">4.1</b> Kolik kuliček zbylo Karle?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pětina z 90 je 90 : 5 = 18 kuliček.</li><li hidden>Karle zbylo 90 − 18 = 72 kuliček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>72 kuliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:4.2">
+<p class="q"><b class="sid">4.2</b> Kolik kuliček měl Lukáš před výhrou nad Matějem?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Všichni tři mají nakonec stejně, kolik?</p>
+<div class="sol" hidden><ol><li hidden>Nakonec měl každý 72 kuliček (jako Karla).</li><li hidden>Každý chlapec dostal od Karly 18 : 2 = 9, takže před tím měl Lukáš 72 − 9 = 63.</li><li hidden>Lukáš nejdřív 20 vyhrál a pak 14 ztratil, celkem +6. Před výhrou měl 63 − 6 = 57.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>57 kuliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:4.3">
+<p class="q"><b class="sid">4.3</b> Kolik kuliček měl Matěj před prohrou s Lukášem?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Matěj po prohře a před darem měl 72 − 9 = 63.</li><li hidden>Prohrál 20 kuliček, před prohrou měl 63 + 20 = 83.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>83 kuliček</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-5" data-tags="logika-a-kombinatorika slovn-lohy">
+<h3><span class="num">Úloha 5</span><span class="pts">3 b.</span><span class="tag">logika a kombinatorika</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">5 talířků a 2 hrnky váží stejně jako 2 mísy. 1 mísa váží stejně jako 3 hrnky.</p>
+<div class="sub" data-key="2021C:5.1">
+<p class="q"><b class="sid">5.1</b> Kolik talířků váží stejně jako 4 hrnky?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Mísu nahraď hrnky.</p>
+<div class="sol" hidden><ol><li hidden>2 mísy = 2 · 3 = 6 hrnků.</li><li hidden>5 talířků + 2 hrnky = 6 hrnků, takže 5 talířků = 4 hrnky.</li><li hidden>4 hrnky váží stejně jako 5 talířků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>5 talířků</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:5.2">
+<p class="q"><b class="sid">5.2</b> Kolik talířků váží stejně jako 4 mísy?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>4 mísy = 4 · 3 = 12 hrnků.</li><li hidden>4 hrnky = 5 talířků, 12 hrnků = 3 · 4 hrnky = 3 · 5 = 15 talířků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>15 talířků</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-6" data-tags="geometrie obsah">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span></h3>
+<p class="intro">Malý čtverec má obsah 4 cm². Velký čtverec se skládá z 9 malých. Trojúhelníky vzniknou rozstřižením čtverce na poloviny.</p>
+<img class="fig" src="../img/2021C_6.png" alt="Obrázek k úloze 6" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Malý čtverec: 4 cm². Velký čtverec: 9 · 4 = <b>36 cm²</b>. Malý trojúhelník (půlka malého čtverce): <b>2 cm²</b>. Velký trojúhelník (půlka velkého): <b>18 cm²</b>.</li></ul></details>
+<div class="sub" data-key="2021C:6.1">
+<p class="q"><b class="sid">6.1</b> Obsah obrazce A.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Rozlož domek na tělo, střechu a komín.</p>
+<div class="sol" hidden><ol><li hidden>Tělo domku: velký čtverec, 36 cm².</li><li hidden>Střecha: dva velké trojúhelníky, 2 · 18 = 36 cm².</li><li hidden>Komín: dva malé čtverce a malý trojúhelník: 2 · 4 + 2 = 10 cm².</li><li hidden>36 + 36 + 10 = 82 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>82 cm²</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:6.2">
+<p class="q"><b class="sid">6.2</b> Obsah obrazce B.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Počítej části zleva doprava.</p>
+<div class="sol" hidden><ol><li hidden>Dva velké čtverce: 2 · 36 = 72 cm².</li><li hidden>Velký trojúhelník vpravo: 18 cm².</li><li hidden>Malé části: 4 malé trojúhelníky nahoře („zuby“) a 1 vlevo dole, to je 5 · 2 = 10 cm², a malý čtverec dole uprostřed 4 cm².</li><li hidden>72 + 18 + 10 + 4 = 104 cm².</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>104 cm²</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<div class="sub" data-key="2021C:7.1">
+<p class="q"><b class="sid">7.1</b> A je vrchol trojúhelníku ABC, |AC| = 4 cm, B a C leží na přímce p, S je střed BC. Sestrojte B, C. Najděte všechna řešení.</p>
+<img class="fig" src="../img/2021C_7-1.png" alt="Obrázek 7.1" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 C leží na p a je od A vzdálený 4 cm. B je souměrný s C podle S.</p>
+<div class="sol" hidden><ol><li hidden>Kružítko do A, poloměr 4 cm: kružnice protne přímku p ve dvou bodech <b>C₁</b> a <b>C₂</b>.</li><li hidden>B je od S stejně daleko jako C, ale na druhé straně: kružítko do S, poloměr SC, na přímce p za S vyznačíme <b>B₁</b> a <b>B₂</b>.</li><li hidden>Dvě řešení: trojúhelníky AB₁C₁ a AB₂C₂.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2021C_7-1k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>2 řešení</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:7.2">
+<p class="q"><b class="sid">7.2</b> K je vrchol obdélníku KLMN. Jedna strana leží na přímce a nebo b a zbývající vrchol na druhé z nich. Sestrojte L, M, N. Najděte všechna řešení.</p>
+<img class="fig" src="../img/2021C_7-2.png" alt="Obrázek 7.2" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Strany obdélníku jsou rovnoběžné a kolmé k přímce, na které leží jedna strana.</p>
+<div class="sol" hidden><ol><li hidden><b>1. řešení: strana MN leží na přímce a.</b> Bodem K vedeme rovnoběžku s a, protne b v bodě <b>L₁</b>. Z K a z L₁ spustíme kolmice na a: paty jsou <b>N₁</b> a <b>M₁</b>.</li><li hidden><b>2. řešení: strana na přímce b.</b> Rovnoběžka s b bodem K protne a v bodě <b>L₂</b>. Kolmice z K a z L₂ na b dají <b>N₂</b>, <b>M₂</b>.</li><li hidden>Dva obdélníky.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2021C_7-2k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>2 řešení</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-8" data-tags="zlomky slovn-lohy">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">zlomky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Petr má 12 kartiček, Pavel o <span class="fr"><span>1</span><span>3</span></span> víc. Marek má o <span class="fr"><span>1</span><span>8</span></span> více než Nela, počty se liší o 6. Alice má 45 a Bára 30.</p>
+<div class="sub" data-key="2021C:8.1">
+<p class="q"><b class="sid">8.1</b> Petr a Pavel mají dohromady méně než 28 kartiček.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden><span class="fr"><span>1</span><span>3</span></span> z 12 = 4, Pavel má 16. Dohromady 12 + 16 = 28, to není méně než 28.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:8.2">
+<p class="q"><b class="sid">8.2</b> Marek má 54 kartiček.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 6 kartiček je <span class="fr"><span>1</span><span>8</span></span> Neliných.</p>
+<div class="sol" hidden><ol><li hidden>Rozdíl 6 kartiček je <span class="fr"><span>1</span><span>8</span></span> Neliných, takže Nela má 8 · 6 = 48.</li><li hidden>Marek má 48 + 6 = 54 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:8.3">
+<p class="q"><b class="sid">8.3</b> Alice má o jednu třetinu kartiček více než Bára.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Třetina z 30 je 10, Alice by měla 40. Má ale 45 (45 − 30 = 15 je polovina 30).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-9" data-tags="grafy-a-tabulky slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">grafy a tabulky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Graf ukazuje ceny 1 kg bylin A, B, C (bez čísel).</p>
+<img class="fig" src="../img/2021C_9.png" alt="Obrázek k úloze 9" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z grafu je cena (v dílcích stupnice): A = 4, B = 5, C = 7.</li></ul></details>
+<div class="sub" data-key="2021C:9">
+<p class="q"><b class="sid">9</b> Vedoucí nasbírala 2 kg A a 1 kg B. Za A dostala o 60 Kč víc než za B. Kolik dostala celkem? (A 130, B 195, C 260, D 390, E více)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Za 2 kg A je 8 dílků, za 1 kg B je 5 dílků.</p>
+<div class="sol" hidden><ol><li hidden>2 kg A: 2 · 4 = 8 dílků. 1 kg B: 5 dílků. Rozdíl 8 − 5 = 3 dílky = 60 Kč, 1 dílek = 20 Kč.</li><li hidden>Celkem 8 + 5 = 13 dílků = 13 · 20 = 260 Kč.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 260 korun</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:10">
+<p class="q"><b class="sid">10</b> Chlapci nasbírali 14 kg byliny B, dívky bylinu C a dostaly stejnou částku. Kolik kg C?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Chlapci: 14 · 5 = 70 dílků.</li><li hidden>Cena C je 7 dílků za kg: 70 : 7 = 10 kg.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 10 kg</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-11" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Mladší dítě dostalo 1 housku, starší 3. Všem 70 dětem rozdali 100 housek.</p>
+<div class="sub" data-key="2021C:11">
+<p class="q"><b class="sid">11</b> O kolik více bylo mladších dětí než starších? (A 10, B 20, C 30, D 40, E 50)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kdyby všichni dostali 1 housku, kolik by jich bylo?</p>
+<div class="sol" hidden><ol><li hidden>Kdyby každý dostal 1 housku, bylo by jich 70. Chybí 100 − 70 = 30 housek.</li><li hidden>Každé starší dítě dostalo o 2 housky víc, takže starších je 30 : 2 = 15.</li><li hidden>Mladších je 70 − 15 = 55. Rozdíl 55 − 15 = 40.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) o 40</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-12" data-tags="geometrie prostorov-p-edstavivost">
+<h3><span class="num">Úloha 12</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">prostorová představivost</span></h3>
+<p class="intro">Ornament ve čtvercové síti není souměrný podle žádné osy. Odebráním jednoho z označených čtverců A–E vznikne nový ornament.</p>
+<img class="fig" src="../img/2021C_12.png" alt="Obrázek k úloze 12" loading="lazy">
+<div class="sub" data-key="2021C:12">
+<p class="q"><b class="sid">12</b> Který čtverec odebereme, aby ani nový ornament nebyl souměrný?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 U každého zkus, jestli ornament po odebrání nezíská osu.</p>
+<div class="sol" hidden><ol><li hidden>Ornament je „skoro souměrný“. Odebráním A vznikne souměrnost podle vodorovné osy, odebráním B podle šikmé osy (úhlopříčky), odebráním C podle svislé osy a odebráním E podle druhé úhlopříčky.</li><li hidden>Jen odebráním D žádná osa nevznikne.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) čtverec D</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-13" data-tags="prostorov-p-edstavivost po-t-n">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">prostorová představivost</span><span class="tag">počítání</span></h3>
+<p class="intro">Velká krychle 4 × 4 × 4 (4 vrstvy po 16 krychličkách, celkem 64). Klára z ní odebrala krychličky (nákres 1), Mirek z Klářiny stavby (nákres 2), Nora z Mirkovy (nákres 3). Děti krychličky jen odebíraly.</p>
+<img class="fig" src="../img/2021C_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Postup: pro každý nákres zjistíme výšky sloupců ve čtvercové podlaze 4 × 4 (jak vysoko každý sloupec sahá). Počet odebraných kostek = rozdíl výšek sloupců.</li></ul></details>
+<div class="sub" data-key="2021C:13.1">
+<p class="q"><b class="sid">13.1</b> Kolik krychliček odebrala Klára?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Klářina stavba má oproti plné velké krychli snížené sloupce na pravé straně a vzadu. Dohromady chybí 7 krychliček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) 7</b></p>
+<p class="tip">⭐ Číslo je podle klíče. Vyzkoušej si to s opravdovými kostkami nebo si nakresli výšky sloupců do tabulky 4 × 4.</p>
+</div></div></div>
+<div class="sub" data-key="2021C:13.2">
+<p class="q"><b class="sid">13.2</b> Kolik nejvíce krychliček mohl Mirek odebrat z Klářiny stavby?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Mirek mohl z Klářiny stavby odebrat jen takové kostky, které na nákresu 2 chybí a nejsou vidět. Nejvíce, co mohl odebrat, je 5 krychliček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 5</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:13.3">
+<p class="q"><b class="sid">13.3</b> Kolik nejméně krychliček musela Nora odebrat z Mirkovy stavby?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Na nákresu 3 vidíme, že vzhledem k Mirkově stavbě chybí určitě 6 krychliček (nejméně).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 6</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021C-14" data-tags="posloupnosti-a-vzory">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">posloupnosti a vzory</span></h3>
+<p class="intro">Trojúhelníkový obrazec je z tmavých šestiúhelníků (6 tmavých trojúhelníků) a bílých trojúhelníků. Řady se číslují od nejkratší. Obrazec má 19 řad.</p>
+<img class="fig" src="../img/2021C_14.png" alt="Obrázek k úloze 14" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Řada číslo k má <b>2k − 1</b> trojúhelníků (1, 3, 5, 7, …).</li><li>Šestiúhelníky tvoří vždy dvojici řad (2. a 3., 4. a 5., 6. a 7., …). Mezi řadami 2j a 2j + 1 je j šestiúhelníků. V každé z těchto dvou řad mají tmavé trojúhelníky <b>3j</b> (každý šestiúhelník dá do řady 3 trojúhelníky).</li><li>Přesvědč se na obrázku: obrazec se 3 řadami má 1 šestiúhelník (j = 1), obrazec s 5 řadami má 1 + 2 = 3 šestiúhelníky, se 7 řadami 1 + 2 + 3 = 6.</li></ul></details>
+<div class="sub" data-key="2021C:14.1">
+<p class="q"><b class="sid">14.1</b> Kolik bílých trojúhelníků je v 9. řadě?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>9. řada = 2j + 1 pro j = 4. Má 2 · 9 − 1 = 17 trojúhelníků, z toho tmavých 3 · 4 = 12.</li><li hidden>Bílých: 17 − 12 = 5.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>5 bílých trojúhelníků</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:14.2">
+<p class="q"><b class="sid">14.2</b> Kolik tmavých trojúhelníků je v 16. řadě?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>16. řada = 2j pro j = 8. Tmavých je 3 · 8 = 24.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>24 tmavých trojúhelníků</b></p>
+</div></div></div>
+<div class="sub" data-key="2021C:14.3">
+<p class="q"><b class="sid">14.3</b> Kolik tmavých šestiúhelníků je v celém obrazci (19 řad)?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Dvojice řad (2,3), (4,5), …, (18,19). Kolik jich je?</p>
+<div class="sol" hidden><ol><li hidden>Dvojic řad je 9 (j = 1 až 9). V j-té dvojici je j šestiúhelníků.</li><li hidden>1 + 2 + 3 + … + 9 = 45.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>45 šestiúhelníků</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2021B.html">← 2021 – varianta B</a><a href="2021D.html">2021 – varianta D →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

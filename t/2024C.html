@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2024 – varianta C – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2024 – varianta C">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2024 – varianta C</h1><p class="src">Zdroj: MA_2024_5C_TS.pdf + M5PCD24C0K03_rozšířený_klíč.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2024C-1" data-task="2024C-1">1</a><a href="#u2024C-2" data-task="2024C-2">2</a><a href="#u2024C-3" data-task="2024C-3">3</a><a href="#u2024C-4" data-task="2024C-4">4</a><a href="#u2024C-5" data-task="2024C-5">5</a><a href="#u2024C-6" data-task="2024C-6">6</a><a href="#u2024C-7" data-task="2024C-7">7</a><a href="#u2024C-8" data-task="2024C-8">8</a><a href="#u2024C-9" data-task="2024C-9">9</a><a href="#u2024C-10" data-task="2024C-10">10</a><a href="#u2024C-11" data-task="2024C-11">11</a><a href="#u2024C-12" data-task="2024C-12">12</a><a href="#u2024C-13" data-task="2024C-13">13</a><a href="#u2024C-14" data-task="2024C-14">14</a></div></div>
+<section class="task" id="u2024C-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2024C:1.1">
+<p class="q"><b class="sid">1.1</b> (12 · 12) : 6 + 12 · 6 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív závorka, pak násobení a dělení, nakonec sčítání.</p>
+<div class="sol" hidden><ol><li hidden>(12 · 12) = 144, 144 : 6 = 24.</li><li hidden>12 · 6 = 72.</li><li hidden>24 + 72 = 96.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>96</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:1.2">
+<p class="q"><b class="sid">1.2</b> (1970 + 8 · 23) − (1971 − 21 : 7) =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 V každé závorce nejdřív násobení nebo dělení.</p>
+<div class="sol" hidden><ol><li hidden>První závorka: 8 · 23 = 184, 1970 + 184 = 2154.</li><li hidden>Druhá závorka: 21 : 7 = 3, 1971 − 3 = 1968.</li><li hidden>2154 − 1968 = 186.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>186</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-2" data-tags="logika-a-kombinatorika po-t-n">
+<h3><span class="num">Úloha 2</span><span class="pts">2 b.</span><span class="tag">logika a kombinatorika</span><span class="tag">počítání</span></h3>
+<p class="intro">Všechny hvězdičky nahraďte stejnou číslicí: ∗36∗ + 1∗∗8 = 5 812.</p>
+<div class="sub" data-key="2024C:2">
+<p class="q"><b class="sid">2</b> Jaká je ta číslice?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Podívej se na řád jednotek: co + 8 skončí číslicí 2?</p>
+<div class="sol" hidden><ol><li hidden>Jednotky: ∗ + 8 musí končit na 2. Jde to jen pro ∗ = 4 (4 + 8 = 12).</li><li hidden>Zkouška: 4364 + 1448 = 5812 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>4</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-3" data-tags="logika-a-kombinatorika po-t-n">
+<h3><span class="num">Úloha 3</span><span class="pts">3 b.</span><span class="tag">logika a kombinatorika</span><span class="tag">počítání</span></h3>
+<p class="intro">Součtový trojúhelník: každé číslo v nižším řádku je součet dvou čísel nad ním. Nahoře jsou dvě stejná šedá pole, třetí číslo je 8, úplně dole je 44.</p>
+<img class="fig" src="../img/2024C_3.png" alt="Obrázek k úloze 3" loading="lazy">
+<div class="sub" data-key="2024C:3">
+<p class="q"><b class="sid">3</b> Jaké číslo je v obou šedých polích?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Označ šedé číslo písmenem a spočítej, co vyjde ve druhém a třetím řádku.</p>
+<div class="sol" hidden><ol><li hidden>Šedé číslo je <b>a</b>. Druhý řádek: a + a = 2a a a + 8.</li><li hidden>Dole: 2a + (a + 8) = 3a + 8.</li><li hidden>3a + 8 = 44, takže 3a = 36 a a = 12.</li><li hidden>Zkouška: 12, 12, 8 → 24, 20 → 44 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>12</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-4" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 4</span><span class="pts">6 b.</span><span class="tag">slovní úlohy</span></h3>
+<div class="sub" data-key="2024C:4.1">
+<p class="q"><b class="sid">4.1</b> Druhé číslo je polovinou prvního. Součet obou čísel je 150. Určete obě čísla.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nakresli první číslo jako 2 díly, druhé jako 1 díl.</p>
+<div class="sol" hidden><ol><li hidden><span class="bars"><span class="br"><span class="bl">první</span><span class="u" style="background:#4f86f7">50</span><span class="u" style="background:#4f86f7">50</span></span><span class="br"><span class="bl">druhé</span><span class="u" style="background:#f2a541">50</span></span></span> Dohromady 3 díly = 150.</li><li hidden>1 díl = 150 : 3 = 50, to je druhé číslo.</li><li hidden>První číslo je 2 · 50 = 100.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>první 100, druhé 50</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:4.2">
+<p class="q"><b class="sid">4.2</b> Olga koupila knížku za 170 Kč a čokoládu za 26 Kč. Maminka jí přidala 100 Kč. Za dárek utratila 180 Kč a zbylo jí 130 Kč. Kolik měla ušetřeno na začátku?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Jdi pozpátku: od konce k začátku dělej opačné počty.</p>
+<div class="sol" hidden><ol><li hidden>Na konci zbylo 130 Kč. Před dárkem měla 130 + 180 = 310 Kč.</li><li hidden>Maminka přidala 100 Kč, bez toho měla 310 − 100 = 210 Kč.</li><li hidden>Před nákupem knížky a čokolády měla 210 + 170 + 26 = 406 Kč.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>406 Kč</b></p>
+<p class="tip">⭐ Když znáš výsledek a chceš začátek, počítej pozpátku a plus s mínus vyměň.</p>
+</div></div></div>
+<div class="sub" data-key="2024C:4.3">
+<p class="q"><b class="sid">4.3</b> Na pastvině je 195 zvířat. Oveček je o polovinu více než kůzlátek a dvakrát více než telátek. Kolik je oveček?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Ovce jsou pořád stejně velká skupina. Zkus ji rozdělit na tolik dílů, aby šla půlit i na dvě stejné poloviny.</p>
+<div class="sol" hidden><ol><li hidden>Ovce označíme 6 dílů (aby šly dělit na 2 a na 3).</li><li hidden>Telata jsou polovina oveček: 3 díly. Kůzlata: ovce jsou o polovinu víc, takže kůzlata = <span class="fr"><span>2</span><span>3</span></span> oveček = 4 díly.</li><li hidden><span class="bars"><span class="br"><span class="bl">ovce</span><span class="u" style="background:#4f86f7">15</span><span class="u" style="background:#4f86f7">15</span><span class="u" style="background:#4f86f7">15</span><span class="u" style="background:#4f86f7">15</span><span class="u" style="background:#4f86f7">15</span><span class="u" style="background:#4f86f7">15</span></span><span class="br"><span class="bl">kůzlata</span><span class="u" style="background:#f2a541">15</span><span class="u" style="background:#f2a541">15</span><span class="u" style="background:#f2a541">15</span><span class="u" style="background:#f2a541">15</span></span><span class="br"><span class="bl">telata</span><span class="u" style="background:#43b581">15</span><span class="u" style="background:#43b581">15</span><span class="u" style="background:#43b581">15</span></span></span> Dohromady 6 + 4 + 3 = 13 dílů = 195.</li><li hidden>1 díl = 195 : 13 = 15, ovcí je 6 · 15 = 90.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>90 oveček</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-5" data-tags="jednotky po-t-n">
+<h3><span class="num">Úloha 5</span><span class="pts">4 b.</span><span class="tag">jednotky</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2024C:5.1">
+<p class="q"><b class="sid">5.1</b> 1 hodina − ▢ sekund = 30 minut</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik sekund má hodina? A kolik 30 minut?</p>
+<div class="sol" hidden><ol><li hidden>1 hodina = 3 600 s, 30 minut = 30 · 60 = 1 800 s.</li><li hidden>3 600 − 1 800 = 1 800.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 800</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:5.2">
+<p class="q"><b class="sid">5.2</b> <span class="fr"><span>1</span><span>4</span></span> kg + 1 250 g − 100 g = 1 kg + ▢ g</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Všechno převeď na gramy.</p>
+<div class="sol" hidden><ol><li hidden><span class="fr"><span>1</span><span>4</span></span> kg = 250 g.</li><li hidden>Vlevo: 250 + 1 250 − 100 = 1 400 g.</li><li hidden>Vpravo: 1 kg = 1 000 g, takže chybí 1 400 − 1 000 = 400 g.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>400</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-6" data-tags="po-t-n grafy-a-tabulky">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">počítání</span><span class="tag">grafy a tabulky</span></h3>
+<p class="intro">Na číselné ose je 10 stejných úseků, čísla 24 a 64 a neznámá čísla A a B.</p>
+<img class="fig" src="../img/2024C_6.png" alt="Obrázek k úloze 6" loading="lazy">
+<div class="sub" data-key="2024C:6.1">
+<p class="q"><b class="sid">6.1</b> Určete A a B.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej úseky mezi 24 a 64.</p>
+<div class="sol" hidden><ol><li hidden>Od 24 do 64 jsou na ose 5 úseků (A je za 1 úsekem, B za 3 úseky, 64 za 5).</li><li hidden>Rozdíl 64 − 24 = 40, takže jeden úsek = 40 : 5 = 8.</li><li hidden>A = 24 + 8 = 32, B = 24 + 3 · 8 = 48. <svg class="nl" viewBox="0 0 440 70" role="img" aria-label="číselná osa"><line x1="16" y1="40" x2="424" y2="40" stroke="currentColor" stroke-width="2"/><line x1="24.0" y1="34" x2="24.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="24.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">0</text><line x1="63.2" y1="34" x2="63.2" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="63.2" y="62" text-anchor="middle" font-size="12" fill="currentColor">8</text><line x1="102.4" y1="34" x2="102.4" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="102.4" y="62" text-anchor="middle" font-size="12" fill="currentColor">16</text><line x1="141.6" y1="34" x2="141.6" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="141.6" y="62" text-anchor="middle" font-size="12" fill="currentColor">24</text><line x1="180.8" y1="34" x2="180.8" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="180.8" y="62" text-anchor="middle" font-size="12" fill="currentColor">32</text><line x1="220.0" y1="34" x2="220.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="220.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">40</text><line x1="259.2" y1="34" x2="259.2" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="259.2" y="62" text-anchor="middle" font-size="12" fill="currentColor">48</text><line x1="298.4" y1="34" x2="298.4" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="298.4" y="62" text-anchor="middle" font-size="12" fill="currentColor">56</text><line x1="337.6" y1="34" x2="337.6" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="337.6" y="62" text-anchor="middle" font-size="12" fill="currentColor">64</text><line x1="376.8" y1="34" x2="376.8" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="376.8" y="62" text-anchor="middle" font-size="12" fill="currentColor">72</text><line x1="416.0" y1="34" x2="416.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="416.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">80</text><circle cx="141.6" cy="40" r="5" fill="var(--accent)"/><text x="141.6" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">24</text><circle cx="180.8" cy="40" r="5" fill="var(--accent)"/><text x="180.8" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">A</text><circle cx="259.2" cy="40" r="5" fill="var(--accent)"/><text x="259.2" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">B</text><circle cx="337.6" cy="40" r="5" fill="var(--accent)"/><text x="337.6" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">64</text></svg></li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A = 32, B = 48</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:6.2">
+<p class="q"><b class="sid">6.2</b> Určete součin A · B.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 32 · 48.</p>
+<div class="sol" hidden><ol><li hidden>32 · 48 = 32 · 50 − 32 · 2 = 1 600 − 64 = 1 536.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 536</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<p class="intro">V rovině leží přímka p a bod K, který na ní neleží.</p>
+<img class="fig" src="../img/2024C_7.png" alt="Obrázek k úloze 7" loading="lazy">
+<div class="sub" data-key="2024C:7.1">
+<p class="q"><b class="sid">7.1</b> Narýsujte jeden čtverec KLMN tak, aby L a M ležely na přímce p.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Strana KL musí být kolmá na p. Kde je L?</p>
+<div class="sol" hidden><ol><li hidden>Z bodu K vedeme <b>kolmici</b> k přímce p. Pata kolmice je bod <b>L</b>.</li><li hidden>Kružítkem zapíchneme do L a odměříme délku LK. Tou délkou udělejme oblouk na přímce p: vyjde bod <b>M</b>.</li><li hidden>Bodem K vedeme rovnoběžku s p (kolmici na KL) a bodem M kolmici na p. Jejich průsečík je <b>N</b>.</li><li hidden>Spojíme KLMN: čtverec.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2024C_7-1k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>čtverec KLMN (druhé řešení je M na druhé straně od L)</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:7.2">
+<p class="q"><b class="sid">7.2</b> Do stejného obrázku narýsujte rovnoramenný trojúhelník KZM s rameny KM a KZ, bod Z leží na p.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Ramena mají stejnou délku, K je vrchol při hlavním úhlu.</p>
+<div class="sol" hidden><ol><li hidden>Z je tak daleko od K jako M, tedy KZ = KM.</li><li hidden>V čtverci je L střed úsečky ZM, protože KL je kolmá na p. Z je tedy bod na p, který je od L stejně daleko jako M, jen na druhé straně.</li><li hidden>Kružítko do L, poloměr LM. Kružnice protne p v M a v druhém bodě <b>Z</b>.</li><li hidden>Spojíme K, Z, M.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2024C_7-2k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>trojúhelník KZM</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-8" data-tags="geometrie obvod obsah">
+<h3><span class="num">Úloha 8</span><span class="pts">3 b.</span><span class="tag">geometrie</span><span class="tag">obvod</span><span class="tag">obsah</span></h3>
+<p class="intro">Ve čtvercové síti (čtvereček má stranu 1 cm) je obrazec z částí A, B, C, D, E. Pravda (A), nebo ne (N)?</p>
+<img class="fig" src="../img/2024C_8.png" alt="Obrázek k úloze 8" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Část E je obdélník široký 1 cm a vysoký 8 cm.</li><li>Část A je obdélník 4 × 7 bez trojúhelníku nahoře (odvěsny 4 a 4): 28 − 8 = 20 cm². C je stejná.</li><li>Část B je trojúhelník s odvěsnami 3 a 3: 3 · 3 : 2 = 4,5 cm². D je stejná.</li></ul></details>
+<div class="sub" data-key="2024C:8.1">
+<p class="q"><b class="sid">8.1</b> Obvod části E je 18 cm.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>2 · (1 + 8) = 18 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:8.2">
+<p class="q"><b class="sid">8.2</b> Obsah části A je právě čtyřikrát větší než obsah části B.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>A = 20 cm², B = 4,5 cm². 4 · 4,5 = 18, ne 20.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:8.3">
+<p class="q"><b class="sid">8.3</b> Obsah celého obrazce je větší než 60 cm².</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>A + C + E + B + D = 20 + 20 + 8 + 4,5 + 4,5 = 57 cm². To je méně než 60.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-9" data-tags="slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span></h3>
+<div class="sub" data-key="2024C:9">
+<p class="q"><b class="sid">9</b> Kilogram broskví stojí 32 Kč, kilogram jablek 28 Kč. Petra koupila stejný počet kilogramů jablek jako broskví a utratila 720 Kč. Kolik kg broskví koupila? (A 6, B 8, C 10, D 12, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik stojí 1 kg broskví a 1 kg jablek dohromady?</p>
+<div class="sol" hidden><ol><li hidden>Jedna „dvojice“ (kilo broskví + kilo jablek) stojí 32 + 28 = 60 Kč.</li><li hidden>720 : 60 = 12 dvojic, tedy 12 kg broskví.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 12</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-10" data-tags="logika-a-kombinatorika">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Zuzana měla méně než 60 bonbónů. Šly beze zbytku rozdělit mezi 2, 3 nebo 4 kamarády. Mezi 7 by zbyly 3.</p>
+<div class="sub" data-key="2024C:10">
+<p class="q"><b class="sid">10</b> Kolik bonbónů měla? (A 24, B 36, C 42, D 48, E 56)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Najdi čísla, která se dělí 2, 3 i 4. Pak zkoušej dělení sedmi.</p>
+<div class="sol" hidden><ol><li hidden>Dělí se 2, 3 i 4, tedy 12: možnosti pod 60 jsou 12, 24, 36, 48.</li><li hidden>Se zbytkem 3 po dělení 7: 24 = 3 · 7 + 3 ✔. 36 = 5 · 7 + 1, 48 = 6 · 7 + 6 ✘.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) 24</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-11" data-tags="geometrie obsah zlomky">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span><span class="tag">zlomky</span></h3>
+<p class="intro">Šedý čtyřúhelník ve čtvercové síti 3 × 3. Alena: více než polovina. Blanka: polovina. Cecílie: <span class="fr"><span>3</span><span>6</span></span>. Darina: <span class="fr"><span>3</span><span>5</span></span>.</p>
+<img class="fig" src="../img/2024C_11.png" alt="Obrázek k úloze 11" loading="lazy">
+<div class="sub" data-key="2024C:11">
+<p class="q"><b class="sid">11</b> Kdo odpověděl správně? (A Alena+Darina, B Blanka+Cecílie, C jen Alena, D jen Darina, E nikdo)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik čtverečků má celá síť? Spočítej šedou plochu.</p>
+<div class="sol" hidden><ol><li hidden>Celá síť má 9 čtverečků.</li><li hidden>Spočítáme bílé části (trojúhelníky u okraje): vlevo nahoře odvěsny 1 a 3 → 1,5; vpravo nahoře odvěsny 2 a 1 → 1; vpravo dole odvěsny 2 a 2 → 2. Bílé: 1,5 + 1 + 2 = 4,5.</li><li hidden>Šedá: 9 − 4,5 = 4,5 čtverečku.</li><li hidden>4,5 z 9 je přesně polovina. Správně je Blanka (<span class="fr"><span>1</span><span>2</span></span>) a Cecílie (<span class="fr"><span>3</span><span>6</span></span> = <span class="fr"><span>1</span><span>2</span></span>).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) Blanka a Cecílie</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-12" data-tags="grafy-a-tabulky">
+<h3><span class="num">Úloha 12</span><span class="pts">3 b.</span><span class="tag">grafy a tabulky</span></h3>
+<p class="intro">Graf ukazuje, kolik každý sourozenec v měsíci našetřil (nahoru) nebo utratil (dolů). Bílý sloupec = Sára, šrafovaný = Dana, šedý = Lukáš.</p>
+<img class="fig" src="../img/2024C_12.png" alt="Obrázek k úloze 12" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z grafu (Kč, + našetřeno, − utraceno), v pořadí leden až červen: <b>Sára</b> +350, +250, −150, −100, +50, +250 · <b>Dana</b> +250, −150, −50, +250, +350, +100 · <b>Lukáš</b> +200, +200, +250, −100, −200, +50.</li></ul></details>
+<div class="sub" data-key="2024C:12.1">
+<p class="q"><b class="sid">12.1</b> Kolik měl Lukáš na konci června, když 1. ledna měl 600 Kč? (A 200, B 400, C 750, D 1 000, E nelze určit)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Změna: 200 + 200 + 250 − 100 − 200 + 50 = 400.</li><li hidden>600 + 400 = 1 000 Kč.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 1 000 Kč</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:12.2">
+<p class="q"><b class="sid">12.2</b> O kolik se změnila částka Sáry za první půlrok? (A 400, B 650, C 750, D 1 250, E 1 800)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>350 + 250 + 50 + 250 = 900 našetřeno, 150 + 100 = 250 utraceno.</li><li hidden>900 − 250 = 650 Kč (zvýšila se).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 650 Kč</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:12.3">
+<p class="q"><b class="sid">12.3</b> Kolik měli dohromady na konci června, když Sára měla 1 050, Dana 750 a Lukáš 600 Kč? (A nelze určit, B 1 250, C 1 800, D 2 400, E 4 200)</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Sára: 1 050 + 650 = 1 700.</li><li hidden>Dana: změna 250 − 150 − 50 + 250 + 350 + 100 = 750, takže 750 + 750 = 1 500.</li><li hidden>Lukáš: 1 000.</li><li hidden>1 700 + 1 500 + 1 000 = 4 200 Kč.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 4 200 Kč</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-13" data-tags="as slovn-lohy">
+<h3><span class="num">Úloha 13</span><span class="pts">3 b.</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Cesta Katky do školy do kopce trvá dvakrát déle než zpět. Obě dohromady 33 minut.</p>
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Cesta ze školy = 1 díl, do školy = 2 díly. 3 díly = 33 min, takže cesta ze školy trvá 11 min a do školy 22 min.</li></ul></details>
+<div class="sub" data-key="2024C:13.1">
+<p class="q"><b class="sid">13.1</b> V kolik nejpozději musí vyjet, aby byla ve škole 10 minut před 8:00?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Ve škole má být v 7:50.</li><li hidden>Cesta trvá 22 min: 7:50 − 22 min = 7:28.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 7:28</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:13.2">
+<p class="q"><b class="sid">13.2</b> V kolik nejpozději musí vyjít pěšky, když sraz je v 8:10 a pěšky jí cesta trvá dvakrát déle než na kole?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Pěšky: 2 · 22 = 44 min.</li><li hidden>8:10 − 44 min = 7:26.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 7:26</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:13.3">
+<p class="q"><b class="sid">13.3</b> Autobusem jede do školy stejně dlouho jako ze školy na kole. Autobus přijíždí ke škole v 7:43. V kolik vyjíždí?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Autobus jede 11 minut.</li><li hidden>7:43 − 11 min = 7:32.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 7:32</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2024C-14" data-tags="slovn-lohy zlomky">
+<h3><span class="num">Úloha 14</span><span class="pts">6 b.</span><span class="tag">slovní úlohy</span><span class="tag">zlomky</span></h3>
+<p class="intro">Tereza měla 40 červených kuliček. První hru vyhrál Pepa a získal <span class="fr"><span>1</span><span>4</span></span> jejích kuliček. Druhou hru vyhrála Tereza a získala od Pepy 16 modrých. Pak měli oba stejný počet kuliček.</p>
+<div class="sub" data-key="2024C:14.1">
+<p class="q"><b class="sid">14.1</b> Kolik modrých kuliček měla Tereza po hrách?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik modrých dostala? Měla nějaké dřív?</p>
+<div class="sol" hidden><ol><li hidden>Na začátku měla jen červené, modré má jen z druhé hry: 16.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>16</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:14.2">
+<p class="q"><b class="sid">14.2</b> Kolik kuliček měli Tereza a Pepa dohromady?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik kuliček Tereza ztratila v první hře a kolik jich pak měla?</p>
+<div class="sol" hidden><ol><li hidden><span class="fr"><span>1</span><span>4</span></span> ze 40 je 10, Tereza má 30 červených.</li><li hidden>Po druhé hře: 30 červených + 16 modrých = 46 kuliček.</li><li hidden>Pepa má stejně, tedy 46. Dohromady 46 + 46 = 92.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>92</b></p>
+</div></div></div>
+<div class="sub" data-key="2024C:14.3">
+<p class="q"><b class="sid">14.3</b> Kolik modrých si na začátku přinesl Pepa?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Co má Pepa po hrách? Co z toho je červené?</p>
+<div class="sol" hidden><ol><li hidden>Pepa má 46 kuliček: 10 červených (vyhrál od Terezy) a zbytek modré: 46 − 10 = 36 modrých.</li><li hidden>Tereza si vzala 16 modrých, takže na začátku jich měl 36 + 16 = 52.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>52</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2024B.html">← 2024 – varianta B</a><a href="2024D.html">2024 – varianta D →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

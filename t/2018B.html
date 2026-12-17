@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2018 – varianta B – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2018 – varianta B">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2018 – varianta B</h1><p class="src">Zdroj: MA_2018_5_B.pdf + M5PBD18C0K02_KSR.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2018B-1" data-task="2018B-1">1</a><a href="#u2018B-2" data-task="2018B-2">2</a><a href="#u2018B-3" data-task="2018B-3">3</a><a href="#u2018B-4" data-task="2018B-4">4</a><a href="#u2018B-5" data-task="2018B-5">5</a><a href="#u2018B-6" data-task="2018B-6">6</a><a href="#u2018B-7" data-task="2018B-7">7</a><a href="#u2018B-8" data-task="2018B-8">8</a><a href="#u2018B-9" data-task="2018B-9">9</a><a href="#u2018B-10" data-task="2018B-10">10</a><a href="#u2018B-11" data-task="2018B-11">11</a><a href="#u2018B-13" data-task="2018B-13">13</a><a href="#u2018B-14" data-task="2018B-14">14</a></div></div>
+<section class="task" id="u2018B-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2018B:1.1">
+<p class="q"><b class="sid">1.1</b> 16 · (100 + 20 + 3) − (3 + 20 + 100) · 10 + 6 · (3 + 20 + 100) − (100 + 20 + 3) · 0 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Všimni si: závorky jsou pořád stejné číslo 123.</p>
+<div class="sol" hidden><ol><li hidden>100 + 20 + 3 = 123 a 3 + 20 + 100 = 123. Všude je číslo 123.</li><li hidden>Vypadá to tak: 16 · 123 − 123 · 10 + 6 · 123 − 123 · 0 = 123 · (16 − 10 + 6 − 0).</li><li hidden>Závorka: 16 − 10 + 6 − 0 = 12. 123 · 12 = 1 476.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 476</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:1.2">
+<p class="q"><b class="sid">1.2</b> 8 000 : [400 : (200 : 8)] =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Počítej od nejvnitřnější závorky.</p>
+<div class="sol" hidden><ol><li hidden>200 : 8 = 25.</li><li hidden>400 : 25 = 16.</li><li hidden>8 000 : 16 = 500.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>500</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-2" data-tags="jednotky as zlomky">
+<h3><span class="num">Úloha 2</span><span class="pts">3 b.</span><span class="tag">jednotky</span><span class="tag">čas</span><span class="tag">zlomky</span></h3>
+<div class="sub" data-key="2018B:2.1">
+<p class="q"><b class="sid">2.1</b> <span class="fr"><span>1</span><span>4</span></span> hodiny + 300 sekund = ▢ minut</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Převeď na minuty.</p>
+<div class="sol" hidden><ol><li hidden>Čtvrt hodiny je 15 minut. 300 s = 5 min.</li><li hidden>15 + 5 = 20.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>20</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:2.2">
+<p class="q"><b class="sid">2.2</b> <span class="fr"><span>1</span><span>2</span></span> km = ▢ · 20 m</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Půl km je kolik metrů?</p>
+<div class="sol" hidden><ol><li hidden>Půl km = 500 m.</li><li hidden>500 : 20 = 25.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>25</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:2.3">
+<p class="q"><b class="sid">2.3</b> 1 500 mm + ▢ cm = 15 m</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Převeď na centimetry.</p>
+<div class="sol" hidden><ol><li hidden>1 500 mm = 150 cm, 15 m = 1 500 cm.</li><li hidden>1 500 − 150 = 1 350.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>1 350</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-3" data-tags="logika-a-kombinatorika">
+<h3><span class="num">Úloha 3</span><span class="pts">3 b.</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Jana nahrála lekce němčiny postupně na CD, na každém je stejný počet lekcí, nejméně 5, nejvíce 10. Jen jedna dvojice ze čtyř lekcí 11, 13, 31 a 33 je nahrána na stejném CD.</p>
+<div class="sub" data-key="2018B:3">
+<p class="q"><b class="sid">3</b> Kolik lekcí může být na jednom CD? Uveďte všechna možná řešení.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/7)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zkus postupně 5, 6, …, 10 lekcí na CD. Na kterém CD jsou lekce 11, 13, 31, 33?</p>
+<div class="sol" hidden><ol><li hidden>Pro každý počet n lekcí na CD zjistíme, na kterém CD je která lekce (číslo CD = lekce : n zaokrouhlené nahoru).</li><li hidden><b>n = 5</b>: lekce 11 a 13 jsou na 3. CD, lekce 31 a 33 na 7. CD. To jsou dvě dvojice, nehodí se.</li><li hidden><b>n = 6</b>: 11 → 2. CD, 13 → 3. CD, 31 → 6. CD, 33 → 6. CD. Jen jedna dvojice (31 a 33) ✔.</li><li hidden><b>n = 7</b>: 11 a 13 na 2. CD, 31 a 33 na 5. CD, dvě dvojice ✗.</li><li hidden><b>n = 8</b>: 11 a 13 na 2. CD, 31 na 4. CD, 33 na 5. CD. Jen jedna dvojice (11 a 13) ✔.</li><li hidden><b>n = 9</b> a <b>n = 10</b>: 11 a 13 jsou na 2. CD, 31 a 33 na 4. CD, dvě dvojice ✗.</li><li hidden>Hodí se jen 6 a 8.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>6 lekcí, 8 lekcí</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-4" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 4</span><span class="pts">5 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Dvě housky váží o 10 g víc než dvě topinky. Jedna houska a dvě topinky váží dohromady 110 g.</p>
+<img class="fig" src="../img/2018B_4.png" alt="Obrázek k úloze 4" loading="lazy">
+<div class="sub" data-key="2018B:4.1">
+<p class="q"><b class="sid">4.1</b> O kolik gramů méně váží jedna topinka než jedna houska?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Co se stane, když rozdělíš obě strany první rovnosti na polovinu?</p>
+<div class="sol" hidden><ol><li hidden>Dvě housky jsou o 10 g těžší než dvě topinky. Jedna houska je tedy o polovinu z 10 g těžší než jedna topinka.</li><li hidden>10 : 2 = 5 g.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>o 5 g</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:4.2">
+<p class="q"><b class="sid">4.2</b> Kolik gramů váží tři topinky?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Houska je o 5 g těžší než topinka. Nahraď housku v druhé rovnosti topinkou plus 5 g.</p>
+<div class="sol" hidden><ol><li hidden>Houska + 2 topinky = 110 g. Houska = topinka + 5 g.</li><li hidden>Tedy topinka + 5 g + 2 topinky = 110 g, tj. 3 topinky + 5 g = 110 g.</li><li hidden>3 topinky: 110 − 5 = 105 g.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>105 g</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:4.3">
+<p class="q"><b class="sid">4.3</b> Kolik gramů váží jedna houska?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Topinka: 105 : 3 = 35 g.</li><li hidden>Houska: 35 + 5 = 40 g. (Kontrola: 40 + 2 · 35 = 110 ✔.)</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>40 g</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-5" data-tags="slovn-lohy zlomky">
+<h3><span class="num">Úloha 5</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">zlomky</span></h3>
+<p class="intro">Maminka rozložila koláče na dva talíře, na oba stejně. Jarda z prvního talíře 5 koláčů snědl a potom na něj přendal 3 koláče z druhého. Emilka pak z talíře s větším počtem odebrala třetinu a odnesla si je v krabičce. Odnesla 5 koláčů.</p>
+<div class="sub" data-key="2018B:5.1">
+<p class="q"><b class="sid">5.1</b> Kolik koláčů maminka upekla?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Třetina koláčů na talíři je 5. Kolik jich tam bylo?</p>
+<div class="sol" hidden><ol><li hidden>Emilka vzala třetinu z talíře s víc koláči a bylo to 5 koláčů, takže na tom talíři bylo 3 · 5 = 15 koláčů.</li><li hidden>Na každém talíři bylo na začátku n koláčů. Na prvním po Jardovi zbylo n − 5 + 3 = n − 2, na druhém n − 3. Na prvním je o 1 víc, takže Emilka brala z prvního talíře.</li><li hidden>n − 2 = 15, takže na každém talíři bylo na začátku 17 koláčů.</li><li hidden>Všech koláčů: 2 · 17 = 34.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>34 koláčů</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:5.2">
+<p class="q"><b class="sid">5.2</b> Kolik koláčů zbylo na druhém talíři?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Na druhém talíři ubyly 3 koláče: 17 − 3 = 14. (Na prvním talíři bylo 15, Emilka vzala 5, zbylo 10; dohromady 14 + 10 + 5 + 5 snězených = 34 ✔.)</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>14 koláčů</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-6" data-tags="posloupnosti-a-vzory as">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">posloupnosti a vzory</span><span class="tag">čas</span></h3>
+<p class="intro">Část plochy hladiny rybníka je znečištěná. Za každý den (24 hodin) se velikost znečištěné plochy zdvojnásobí.</p>
+<div class="sub" data-key="2018B:6.1">
+<p class="q"><b class="sid">6.1</b> Kolikrát se zvětší znečištěná plocha za dva dny?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Za první den 2krát, za druhý den znovu 2krát: 2 · 2 = 4krát.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>4krát</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:6.2">
+<p class="q"><b class="sid">6.2</b> Kolikrát menší byla znečištěná plocha před třemi dny?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Jdi zpátky: před jedním dnem byla poloviční.</p>
+<div class="sol" hidden><ol><li hidden>Před jedním dnem poloviční, před dvěma dny čtvrtinová, před třemi dny osminová.</li><li hidden>Byla 2 · 2 · 2 = 8krát menší.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>8krát</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:6.3">
+<p class="q"><b class="sid">6.3</b> Znečištěná plocha pokrývá osminu hladiny. Za kolik dnů se rozšíří na celou plochu?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Osmina → čtvrtina → …</p>
+<div class="sol" hidden><ol><li hidden>Po 1 dni dvě osminy = čtvrtina, po 2 dnech čtvrtina · 2 = polovina, po 3 dnech celá hladina. <span class="bars"><span class="br"><span class="bl">Dnes</span><span class="u" style="background:#4f86f7"><span class="fr"><span>1</span><span>8</span></span></span></span><span class="br"><span class="bl">Po 1 dni</span><span class="u" style="background:#f2a541"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#f2a541"><span class="fr"><span>1</span><span>8</span></span></span></span><span class="br"><span class="bl">Po 2 dnech</span><span class="u" style="background:#43b581"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#43b581"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#43b581"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#43b581"><span class="fr"><span>1</span><span>8</span></span></span></span><span class="br"><span class="bl">Po 3 dnech</span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span><span class="u" style="background:#e5677d"><span class="fr"><span>1</span><span>8</span></span></span></span></span></li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>3 dny</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<p class="intro">V rovině leží body A, F, G. Bod A je vrchol čtverce ABCD, vrchol B leží na polopřímce AF a uvnitř strany CD leží bod G.</p>
+<div class="sub" data-key="2018B:7.1">
+<p class="q"><b class="sid">7.1</b> Sestrojte chybějící vrcholy B, C, D čtverce ABCD.</p>
+<img class="fig" src="../img/2018B_7.png" alt="Obrázek 7.1" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Strana čtverce je stejně dlouhá jako vzdálenost přímky CD od přímky AB. Přímka CD prochází bodem G.</p>
+<div class="sol" hidden><ol><li hidden>Strana CD je rovnoběžná s AB a leží na ní bod G. Vzdálenost G od přímky AF je tedy rovna straně čtverce.</li><li hidden>Z bodu G spustíme kolmici na přímku AF. Označíme její patu H. Délka |GH| je strana čtverce.</li><li hidden>Kružítkem se středem A a poloměrem |GH| protneme polopřímku AF: bod <b>B</b>.</li><li hidden>Z bodu A vedeme kolmici k AB a na ní (směrem k G) naneseme |GH|: bod <b>D</b>.</li><li hidden>Bodem D vedeme rovnoběžku s AB (přímka DC prochází bodem G) a bodem B kolmici k AB, průsečík je bod <b>C</b>. Čtverec ABCD narýsujeme.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2018B_7k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>čtverec ABCD</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:7.2">
+<p class="q"><b class="sid">7.2</b> Na úsečce AD sestrojte bod E, který je vrcholem rovnoramenného trojúhelníku EFG se základnou EG. Trojúhelník EFG narýsujte.</p>
+<img class="fig" src="../img/2018B_7.png" alt="Obrázek 7.2" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Když je základna EG, stejně dlouhá jsou ramena FE a FG. Bod E je tedy na kružnici se středem F.</p>
+<div class="sol" hidden><ol><li hidden>Základna je EG, ramena jsou tedy EF a GF. Bod F je od E a G stejně vzdálen, a to znamená |FE| = |FG|.</li><li hidden>Kružítkem se středem F a poloměrem |FG| nakreslíme kružnici (oblouk). Protne úsečku AD v bodě <b>E</b>.</li><li hidden>Narýsujeme trojúhelník EFG.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2018B_7k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>bod E (průsečík kružnice (F, |FG|) s úsečkou AD)</b></p>
+<p class="tip">⭐ Základna EG znamená, že stejně dlouhé jsou strany FE a FG. V klíči na obrázku jsou E a G spojené a EF je vodorovná úsečka.</p>
+</div></div></div>
+<div class="sub" data-key="2018B:7.3">
+<p class="q"><b class="sid">7.3</b> Sestrojte přímku o, která prochází bodem F a je kolmá k přímce EG.</p>
+<img class="fig" src="../img/2018B_7.png" alt="Obrázek 7.3" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolmici k přímce vedeme bodem, který na přímce neleží.</p>
+<div class="sol" hidden><ol><li hidden>Přímku EG prodloužíme. Z bodu F, který na ní neleží, sestrojíme kolmici (trojúhelníkem nebo kružítkem: kružnice se středem F protne EG ve dvou bodech, těmi vedeme oblouky o stejném poloměru a jejich průsečík spojíme s F).</li><li hidden>Vznikne přímka <b>o</b>.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2018B_7k.png" alt="Řešení 7.3" loading="lazy">
+<p class="ans">Výsledek: <b>přímka o</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-8" data-tags="geometrie obsah obvod">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">geometrie</span><span class="tag">obsah</span><span class="tag">obvod</span></h3>
+<p class="intro">Čtvercová síť má čtverečky 1 cm × 1 cm. Ve čtvercové síti jsou bílé obrazce A, B s vrcholy v mřížových bodech.</p>
+<img class="fig" src="../img/2018B_8.png" alt="Obrázek k úloze 8" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Obsah obrazce A: obdélník, do kterého A zapadá, má 5 × 6 = 30 cm². Odečteme tři trojúhelníky a čtyřúhelníkovou část. Jednodušeji: nepatřící části jsou trojúhelník vlevo nahoře (3 · 6 : 2 = 9 cm²) a dole vpravo kus složený z trojúhelníků 2 cm², 5 cm² a 1 cm² (celkem 8 cm²). Obsah A: <b>30 − 9 − 8 = 13 cm²</b>.</li><li>Obsah obrazce B: obdélník 4 × 6 = 24 cm². Nepatří sem trojúhelník vlevo nahoře (1 · 4 : 2 = 2 cm²) a trojúhelník vpravo (3 · 6 : 2 = 9 cm²). Obsah B: <b>24 − 2 − 9 = 13 cm²</b>.</li></ul></details>
+<div class="sub" data-key="2018B:8.1">
+<p class="q"><b class="sid">8.1</b> Obsah obrazce A je stejný jako obsah obrazce B.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>A má 13 cm², B má 13 cm². Tvrzení platí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:8.2">
+<p class="q"><b class="sid">8.2</b> Obsah obrazce A je větší než 12 cm².</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>13 je větší než 12. Tvrzení platí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:8.3">
+<p class="q"><b class="sid">8.3</b> Obvod obrazce A je větší než obvod obrazce B.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Najdi strany, které jsou v obou obrazcích stejné, a porovnej zbytek.</p>
+<div class="sol" hidden><ol><li hidden>Dvě šikmé strany jsou v obou obrazcích stejně dlouhé: jedna se posunem 3 doprava a 6 dolů a jedna se posunem 1 a 4.</li><li hidden>Zbývá porovnat zbytek. A: horní strana 2 cm a šikmá strana s posuny 4 a 2. B: horní strana 3 cm, spodní 1 cm a svislá strana 2 cm, dohromady 6 cm.</li><li hidden>Šikmá strana s posuny 4 a 2 je přepona pravoúhlého trojúhelníku, takže je delší než 4 cm. Zbytek A je tedy víc než 2 + 4 = 6 cm.</li><li hidden>Obvod A je větší než obvod B.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+<p class="tip">⭐ Přesně: obvod A ≈ 17,3 cm, obvod B ≈ 16,8 cm.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-9" data-tags="as slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Teta při práci spotřebuje jedno klubko provázku za 20 minut. Teta pracovala 2 hodiny a první hodinu s ní pracoval ještě strýc. Dohromady za 2 hodiny spotřebovali 10 klubek.</p>
+<div class="sub" data-key="2018B:9">
+<p class="q"><b class="sid">9</b> Kolik klubek spotřeboval za první hodinu samotný strýc? (A o 1 klubko víc než teta za stejnou dobu, B stejně, C žádné, D o 1 klubko méně, E o 2 méně)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik klubek spotřebuje teta za hodinu?</p>
+<div class="sol" hidden><ol><li hidden>Teta spotřebuje 1 klubko za 20 minut, za hodinu 3 klubka a za 2 hodiny 6 klubek.</li><li hidden>Strýc spotřeboval 10 − 6 = 4 klubka.</li><li hidden>Teta za první hodinu měla 3 klubka. Strýc 4, tedy o 1 klubko víc.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) o 1 klubko víc než teta za stejnou dobu</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-10" data-tags="zlomky slovn-lohy">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">zlomky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Jan, Petr a Alena česali třešně, do každého košíku 3 kg. Každý z chlapců naplnil o polovinu větší počet košíků než Alena. Do večera načesali všichni tři dohromady 72 kg třešní.</p>
+<div class="sub" data-key="2018B:10">
+<p class="q"><b class="sid">10</b> Kolik košíků načesala Alena? (A méně než 4, B 4, C 5, D 6, E více než 6)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kolik je to košíků dohromady? Alena = 2 díly, každý chlapec = 3 díly.</p>
+<div class="sol" hidden><ol><li hidden>72 kg : 3 kg = 24 košíků dohromady.</li><li hidden>Když Alena má 2 díly, každý chlapec o polovinu víc, tedy 3 díly. Dohromady 2 + 3 + 3 = 8 dílů.</li><li hidden><span class="bars"><span class="br"><span class="bl">Alena</span><span class="u" style="background:#4f86f7">24 košíků</span><span class="u" style="background:#4f86f7">24 košíků</span></span><span class="br"><span class="bl">Jan</span><span class="u" style="background:#f2a541">24 košíků</span><span class="u" style="background:#f2a541">24 košíků</span><span class="u" style="background:#f2a541">24 košíků</span></span><span class="br"><span class="bl">Petr</span><span class="u" style="background:#43b581">24 košíků</span><span class="u" style="background:#43b581">24 košíků</span><span class="u" style="background:#43b581">24 košíků</span></span></span></li><li hidden>1 díl = 24 : 8 = 3 košíky, Alena 2 · 3 = 6 košíků.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) 6</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-11" data-tags="prostorov-p-edstavivost logika-a-kombinatorika">
+<h3><span class="num">Úloha 11</span><span class="pts">4 b.</span><span class="tag">prostorová představivost</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">V krychli slepené ze 125 krychliček (5 × 5 × 5) se vytvoří 9 otvorů skrz naskrz. V 1. fázi se vytlačí 3 svislé otvory (15 krychliček), ve 2. fázi tři otvory zepředu dozadu a ve 3. fázi tři otvory zprava doleva.</p>
+<img class="fig" src="../img/2018B_11.png" alt="Obrázek k úloze 11" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Každý otvor prochází 5 krychličkami. Pokud otvory zasahují do stejných krychliček, ty se vytlačí jen jednou. Proto <b>do počtu vytlačených krychliček započítáváme jen ty, které ještě nechybí</b>.</li><li>1. fáze: tři svislé otvory, 3 · 5 = <b>15</b> krychliček (otvory se navzájem nekříží).</li></ul></details>
+<div class="sub" data-key="2018B:11">
+<p class="q"><b class="sid">11</b> Kolik krychliček se vytlačí ve 2. fázi? (A méně než 11, B 11, C 12, D 13, E více než 13)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Každý ze tří vodorovných otvorů má 5 krychliček. Kolik z nich je už vytlačeno svislými otvory?</p>
+<div class="sol" hidden><ol><li hidden>Tři otvory zepředu dozadu mají dohromady 3 · 5 = 15 krychliček.</li><li hidden>Podle obrázku se tyto otvory kříží se svislými otvory celkem ve 4 krychličkách. Ty už jsou vytlačeny.</li><li hidden>15 − 4 = 11 nových krychliček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 11</b></p>
+<p class="tip">⭐ Počet křížení (4) vyčti z obrázku: svislé otvory jsou ve sloupcích 3, 4, 3 zleva, vodorovné otvory zepředu dozadu ve sloupcích 3, 2, 3 zleva. Křížit se mohou jen otvory ve stejném sloupci zleva: dva svislé ve sloupci 3 a dva vodorovné ve sloupci 3 dají 2 · 2 = 4 křížení.</p>
+</div></div></div>
+<div class="sub" data-key="2018B:12">
+<p class="q"><b class="sid">12</b> Kolik krychliček zbude po vytvoření všech 9 otvorů? (A 87, B 88, C 89, D 90, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej, kolik se vytlačilo ve 3. fázi, když 3 otvory zprava doleva mají 15 krychliček.</p>
+<div class="sol" hidden><ol><li hidden>Po 1. fázi je vytlačeno 15, po 2. fázi 15 + 11 = 26.</li><li hidden>Ve 3. fázi mají tři otvory 15 krychliček. Podle obrázku jsou 2 + 2 + 1 = 5 z nich už vytlačeno, tedy se vytlačí 10 nových.</li><li hidden>Celkem vytlačeno 15 + 11 + 10 = 36.</li><li hidden>Zbude 125 − 36 = 89 krychliček.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 89</b></p>
+<p class="tip">⭐ Hodnotu ve 3. fázi (10 nových) je třeba zkontrolovat v obrázku: z 15 krychliček jsou 2 + 2 + 1 už vytlačeny. Výsledek 89 potvrzuje klíč.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-13" data-tags="slovn-lohy grafy-a-tabulky logika-a-kombinatorika">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">slovní úlohy</span><span class="tag">grafy a tabulky</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Páté třídy uspořádaly sběr papíru. V 5. A dívky nasbíraly o 30 kg víc než chlapci, tedy o pětinu víc. V 5. B nasbírali žáci celkem 480 kg, dívky dvakrát víc než chlapci. V 5. C je 27 žáků, každý přinesl stejné množství papíru. Chlapců je o 3 víc než dívek, a proto chlapci nasbírali o 72 kg víc než dívky.</p>
+<img class="fig" src="../img/2018B_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<div class="sub" data-key="2018B:13.1">
+<p class="q"><b class="sid">13.1</b> Kolik kg papíru nasbírali žáci 5. A celkem? (A méně než 320, B 320, C 330, D 350, E 360)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 30 kg je pětina čeho?</p>
+<div class="sol" hidden><ol><li hidden>Dívky mají o 30 kg víc než chlapci a to je pětina toho, co nasbírali chlapci. Chlapci: 5 · 30 = 150 kg.</li><li hidden>Dívky: 150 + 30 = 180 kg.</li><li hidden>Celkem 150 + 180 = 330 kg.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 330 kg</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:13.2">
+<p class="q"><b class="sid">13.2</b> Kolik kg papíru nasbíraly dívky z 5. B?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Dívky 2 díly, chlapci 1 díl.</p>
+<div class="sol" hidden><ol><li hidden>Dívky 2 díly, chlapci 1 díl, dohromady 3 díly = 480 kg.</li><li hidden><span class="bars"><span class="br"><span class="bl">Chlapci</span><span class="u" style="background:#4f86f7">480 kg</span></span><span class="br"><span class="bl">Dívky</span><span class="u" style="background:#f2a541">480 kg</span><span class="u" style="background:#f2a541">480 kg</span></span></span></li><li hidden>1 díl = 160 kg, dívky 2 · 160 = 320 kg.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 320 kg</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:13.3">
+<p class="q"><b class="sid">13.3</b> Kolik kg papíru nasbírali chlapci z 5. C?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Chlapců je o 3 víc než dívek. Každý žák přinesl stejně.</p>
+<div class="sol" hidden><ol><li hidden>Chlapců + dívek = 27 a chlapců je o 3 víc: (27 − 3) : 2 = 12 dívek a 15 chlapců.</li><li hidden>Chlapci nasbírali o 72 kg víc než dívky, to jsou ti 3 chlapci navíc. 72 : 3 = 24 kg papíru na žáka.</li><li hidden>Chlapci: 15 · 24 = 360 kg.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 360 kg</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2018B-14" data-tags="posloupnosti-a-vzory">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">posloupnosti a vzory</span></h3>
+<p class="intro">Ze stejně velkých čtverečků se sestavují obdélníky. První má 2 čtverečky. Každý další vznikne tak, že se k předchozímu přidá dole řada tmavých čtverečků a vpravo jeden sloupec bílých. Číslo nad obdélníkem je počet všech čtverečků, číslo vpravo počet bílých čtverečků v nejdelším z přidaných sloupců.</p>
+<img class="fig" src="../img/2018B_14.png" alt="Obrázek k úloze 14" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Obdélníky v obrázku mají 2, 6, 12, 20 čtverečků, tedy 1 · 2, 2 · 3, 3 · 4, 4 · 5. Číslo vpravo (1, 2, 3, 4) je právě to menší číslo.</li><li>Obdélník s číslem <b>k</b> vpravo má <b>k · (k + 1)</b> čtverečků (výška k, šířka k + 1).</li></ul></details>
+<div class="sub" data-key="2018B:14.1">
+<p class="q"><b class="sid">14.1</b> Obdélník má 110 čtverečků. Kolik bílých čtverečků je v nejdelším z přidaných sloupců?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Najdi dvě po sobě jdoucí čísla, jejichž součin je 110.</p>
+<div class="sol" hidden><ol><li hidden>k · (k + 1) = 110: 10 · 11 = 110, takže k = 10.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>10</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:14.2">
+<p class="q"><b class="sid">14.2</b> Nejdelší z přidaných sloupců má 20 bílých čtverečků. Kolik čtverečků má obdélník?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>k = 20, čtverečků 20 · 21 = 420.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>420</b></p>
+</div></div></div>
+<div class="sub" data-key="2018B:14.3">
+<p class="q"><b class="sid">14.3</b> Počet čtverečků je větší než 900 a menší než 1 000. Určete přesný počet (všechna řešení).</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Hledáme k · (k + 1) mezi 900 a 1 000. Zkus k kolem 30.</p>
+<div class="sol" hidden><ol><li hidden>29 · 30 = 870 (je málo).</li><li hidden>30 · 31 = 930 ✔ (mezi 900 a 1 000).</li><li hidden>31 · 32 = 992 ✔.</li><li hidden>32 · 33 = 1 056 (je moc).</li><li hidden>Dvě řešení: 930 a 992.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>930 nebo 992</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2018A.html">← 2018 – 1. řádný termín (A)</a><a href="2017A.html">2017 – varianta A →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

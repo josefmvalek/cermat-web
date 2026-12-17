@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021 – varianta D – Přijímačky z matematiky</title>
+<meta name="description" content="Řešené úlohy z přijímacích zkoušek CERMAT, Matematika 5: 2021 – varianta D">
+<script>try{var t=localStorage.getItem('cermat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<header class="top">
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="brand" href="../index.html">Přijímačky z matematiky</a>
+<button id="theme" aria-label="Světlý / tmavý režim" title="Světlý / tmavý režim">🌓</button>
+</header>
+<div class="wrap">
+<nav id="side"><a class="home" href="../index.html">Úvod a hledání</a>
+<div class="ny"><b>2026</b>
+<a href="../t/2026A.html" data-test="2026A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2026B.html" data-test="2026B" data-n="28"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2026C.html" data-test="2026C" data-n="28"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2026D.html" data-test="2026D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2025</b>
+<a href="../t/2025A.html" data-test="2025A" data-n="28"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2025B.html" data-test="2025B" data-n="31"><span>2. řádný termín (B)</span><i class="cnt"></i></a>
+<a href="../t/2025C.html" data-test="2025C" data-n="29"><span>1. náhradní termín (C)</span><i class="cnt"></i></a>
+<a href="../t/2025D.html" data-test="2025D" data-n="29"><span>2. náhradní termín (D)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2024</b>
+<a href="../t/2024A.html" data-test="2024A" data-n="28"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2024B.html" data-test="2024B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2024C.html" data-test="2024C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2024D.html" data-test="2024D" data-n="29"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2023</b>
+<a href="../t/2023A.html" data-test="2023A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2023B.html" data-test="2023B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2023C.html" data-test="2023C" data-n="27"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2023D.html" data-test="2023D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2022</b>
+<a href="../t/2022A.html" data-test="2022A" data-n="30"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2022B.html" data-test="2022B" data-n="27"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2022C.html" data-test="2022C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a href="../t/2022D.html" data-test="2022D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2021</b>
+<a href="../t/2021A.html" data-test="2021A" data-n="29"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2021B.html" data-test="2021B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2021C.html" data-test="2021C" data-n="28"><span>varianta C</span><i class="cnt"></i></a>
+<a class="cur" href="../t/2021D.html" data-test="2021D" data-n="28"><span>varianta D</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2020</b>
+<a href="../t/2020A.html" data-test="2020A" data-n="26"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2020I.html" data-test="2020I" data-n="29"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2019</b>
+<a href="../t/2019A.html" data-test="2019A" data-n="29"><span>1. termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2019B.html" data-test="2019B" data-n="29"><span>2. termín (B)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2018</b>
+<a href="../t/2018A.html" data-test="2018A" data-n="29"><span>1. řádný termín (A)</span><i class="cnt"></i></a>
+<a href="../t/2018B.html" data-test="2018B" data-n="30"><span>varianta B</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2017</b>
+<a href="../t/2017A.html" data-test="2017A" data-n="27"><span>varianta A</span><i class="cnt"></i></a>
+<a href="../t/2017B.html" data-test="2017B" data-n="29"><span>varianta B</span><i class="cnt"></i></a>
+<a href="../t/2017O.html" data-test="2017O" data-n="28"><span>ilustrační test (osmiletá gymnázia)</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2016</b>
+<a href="../t/2016A.html" data-test="2016A" data-n="31"><span>didaktický test</span><i class="cnt"></i></a>
+<a href="../t/2016I.html" data-test="2016I" data-n="30"><span>ilustrační test</span><i class="cnt"></i></a>
+</div>
+<div class="ny"><b>2015</b>
+<a href="../t/2015A.html" data-test="2015A" data-n="30"><span>didaktický test</span><i class="cnt"></i></a>
+</div></nav>
+<div id="shade"></div>
+<main>
+<div class="thead"><h1>2021 – varianta D</h1><p class="src">Zdroj: M5D_2021_DT.pdf + M5D_2021_KLIC.pdf</p><div class="tools"><button id="all">Ukázat všechna řešení</button><button id="reset" title="Smaže značky Zvládnuto u tohoto testu">Vynulovat hotové</button><button onclick="print()">Tisk</button></div><div class="jump" aria-label="Skok na úlohu"><a href="#u2021D-1" data-task="2021D-1">1</a><a href="#u2021D-2" data-task="2021D-2">2</a><a href="#u2021D-3" data-task="2021D-3">3</a><a href="#u2021D-4" data-task="2021D-4">4</a><a href="#u2021D-5" data-task="2021D-5">5</a><a href="#u2021D-6" data-task="2021D-6">6</a><a href="#u2021D-7" data-task="2021D-7">7</a><a href="#u2021D-8" data-task="2021D-8">8</a><a href="#u2021D-9" data-task="2021D-9">9</a><a href="#u2021D-10" data-task="2021D-10">10</a><a href="#u2021D-11" data-task="2021D-11">11</a><a href="#u2021D-12" data-task="2021D-12">12</a><a href="#u2021D-13" data-task="2021D-13">13</a><a href="#u2021D-14" data-task="2021D-14">14</a></div></div>
+<section class="task" id="u2021D-1" data-tags="po-t-n">
+<h3><span class="num">Úloha 1</span><span class="pts">4 b.</span><span class="tag">počítání</span></h3>
+<div class="sub" data-key="2021D:1.1">
+<p class="q"><b class="sid">1.1</b> (11 706 − 7 302) : 12 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív závorka.</p>
+<div class="sol" hidden><ol><li hidden>Závorka: 11 706 − 7 302 = 4 404.</li><li hidden>4 404 : 12 = 367 (12 · 367 = 4 404).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>367</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:1.2">
+<p class="q"><b class="sid">1.2</b> 2 · 1 600 − 585 − 85 · 20 =</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív násobení.</p>
+<div class="sol" hidden><ol><li hidden>Násobení: 2 · 1 600 = 3 200 a 85 · 20 = 1 700.</li><li hidden>3 200 − 585 = 2 615, pak 2 615 − 1 700 = 915.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>915</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-2" data-tags="posloupnosti-a-vzory po-t-n">
+<h3><span class="num">Úloha 2</span><span class="pts">3 b.</span><span class="tag">posloupnosti a vzory</span><span class="tag">počítání</span></h3>
+<p class="intro">Na číselné ose je šestnáct stejných dílků, číslo 45 a neznámá čísla A a B. B je dvakrát větší než A. A + B = 45 + C.</p>
+<img class="fig" src="../img/2021D_2.png" alt="Obrázek k úloze 2" loading="lazy">
+<div class="sub" data-key="2021D:2.1">
+<p class="q"><b class="sid">2.1</b> Kam na osu patří číslo 0 a číslo C?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/6)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej, kolik dílků je mezi 45 a A a mezi A a B. Jedním dílkem označ neznámou délku.</p>
+<div class="sol" hidden><ol><li hidden>Z obrázku: od 45 k A jsou <b>2 dílky</b>, od A k B je <b>5 dílků</b>. Jeden dílek označíme d.</li><li hidden>A = 45 + 2d, B = 45 + 7d. Podle zadání B = 2 · A, tedy 45 + 7d = 90 + 4d.</li><li hidden>Odtud 3d = 45, takže <b>d = 15</b>. Jeden dílek je 15.</li><li hidden>Číslo 0 je o 45 vlevo od čísla 45, to je 45 : 15 = <b>3 dílky doleva</b> od 45.</li><li hidden>A = 45 + 30 = 75, B = 45 + 105 = 150 (opravdu 2 · 75). A + B = 225, takže 225 = 45 + C a C = 180.</li><li hidden>C je o 180 − 45 = 135 větší než 45, to je 135 : 15 = <b>9 dílků doprava</b> od 45 (o 2 dílky za B). <svg class="nl" viewBox="0 0 440 70" role="img" aria-label="číselná osa"><line x1="16" y1="40" x2="424" y2="40" stroke="currentColor" stroke-width="2"/><line x1="24.0" y1="34" x2="24.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="24.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">0</text><line x1="56.7" y1="34" x2="56.7" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="56.7" y="62" text-anchor="middle" font-size="12" fill="currentColor">15</text><line x1="89.3" y1="34" x2="89.3" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="89.3" y="62" text-anchor="middle" font-size="12" fill="currentColor">30</text><line x1="122.0" y1="34" x2="122.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="122.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">45</text><line x1="154.7" y1="34" x2="154.7" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="154.7" y="62" text-anchor="middle" font-size="12" fill="currentColor">60</text><line x1="187.3" y1="34" x2="187.3" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="187.3" y="62" text-anchor="middle" font-size="12" fill="currentColor">75</text><line x1="220.0" y1="34" x2="220.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="220.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">90</text><line x1="252.7" y1="34" x2="252.7" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="252.7" y="62" text-anchor="middle" font-size="12" fill="currentColor">105</text><line x1="285.3" y1="34" x2="285.3" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="285.3" y="62" text-anchor="middle" font-size="12" fill="currentColor">120</text><line x1="318.0" y1="34" x2="318.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="318.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">135</text><line x1="350.7" y1="34" x2="350.7" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="350.7" y="62" text-anchor="middle" font-size="12" fill="currentColor">150</text><line x1="383.3" y1="34" x2="383.3" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="383.3" y="62" text-anchor="middle" font-size="12" fill="currentColor">165</text><line x1="416.0" y1="34" x2="416.0" y2="46" stroke="currentColor" stroke-width="1.5"/><text x="416.0" y="62" text-anchor="middle" font-size="12" fill="currentColor">180</text><circle cx="24.0" cy="40" r="5" fill="var(--accent)"/><text x="24.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">0</text><circle cx="122.0" cy="40" r="5" fill="var(--accent)"/><text x="122.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">45</text><circle cx="187.3" cy="40" r="5" fill="var(--accent)"/><text x="187.3" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">A</text><circle cx="350.7" cy="40" r="5" fill="var(--accent)"/><text x="350.7" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">B</text><circle cx="416.0" cy="40" r="5" fill="var(--accent)"/><text x="416.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">C</text></svg></li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>0 je 3 dílky vlevo od 45, C je 9 dílků vpravo od 45 (2 dílky za B)</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-3" data-tags="as slovn-lohy">
+<h3><span class="num">Úloha 3</span><span class="pts">4 b.</span><span class="tag">čas</span><span class="tag">slovní úlohy</span></h3>
+<div class="sub" data-key="2021D:3.1">
+<p class="q"><b class="sid">3.1</b> Telefonní hovor trval 8 minut 55 sekund. Žárovka poprvé blikla po 25 s a pak znovu po každých 25 s. Kolikrát blikla?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Převeď celý hovor na sekundy.</p>
+<div class="sol" hidden><ol><li hidden>8 min 55 s = 8 · 60 + 55 = 535 s.</li><li hidden>Blikla v 25 s, 50 s, 75 s, … Kolikrát se vejde 25 do 535? 535 : 25 = 21 a zbyde 10.</li><li hidden>Žárovka blikla 21krát (na další bliknutí v 550. sekundě hovor už neběží).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>21krát</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:3.2">
+<p class="q"><b class="sid">3.2</b> Labe protéká dvěma státy, celý tok má 1 094 km. V Německu je tok o 352 km delší než v ČR. Jak dlouhý je tok v Německu?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Kdyby byly oba kusy stejně dlouhé, kolik by to bylo dohromady?</p>
+<div class="sol" hidden><ol><li hidden>Kdybychom Německu ubrali 352 km, byly by oba úseky stejně dlouhé: 1 094 − 352 = 742 km.</li><li hidden>To jsou dva stejné díly: 742 : 2 = 371 km je tok v ČR.</li><li hidden>V Německu: 371 + 352 = 723 km. Kontrola: 371 + 723 = 1 094 ✔.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>723 km</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-4" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 4</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">V dětské hře lze nakupovat jen takto: za 5 mincí 3 autíčka, za 3 mince 4 figurky. Nelze koupit jednotlivé kusy, jen celé balíčky.</p>
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Autíček kupujeme po <b>3</b> (balíček stojí 5 mincí), figurek po <b>4</b> (balíček stojí 3 mince).</li></ul></details>
+<div class="sub" data-key="2021D:4.1">
+<p class="q"><b class="sid">4.1</b> Amélie chce několik autíček a dvakrát tolik figurek. Nejmenší počet mincí?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Počet autíček musí jít dělit 3 a dvojnásobek musí jít dělit 4.</p>
+<div class="sol" hidden><ol><li hidden>Autíček je násobek 3. Figurek je dvakrát tolik a musí to být násobek 4, takže autíček musí být násobek 2.</li><li hidden>Násobek 2 i 3 současně: nejmenší je 6 autíček. Figurek pak je 12.</li><li hidden>6 autíček = 2 balíčky po 5 mincích = 10 mincí. 12 figurek = 3 balíčky po 3 mincích = 9 mincí.</li><li hidden>Celkem 10 + 9 = 19 mincí.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>19 mincí</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:4.2">
+<p class="q"><b class="sid">4.2</b> Franta chce o 10 autíček více než figurek. Nejmenší počet mincí?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zkoušej počet figurek 4, 8, 12, … a ověř, jestli figurky + 10 jde dělit třemi.</p>
+<div class="sol" hidden><ol><li hidden>Figurek je násobek 4: 4, 8, 12, … Autíček je o 10 víc a musí být násobek 3.</li><li hidden>4 figurky: 14 autíček (není násobek 3). 8 figurek: 18 autíček ✔ (18 = 6 · 3).</li><li hidden>18 autíček = 6 balíčků po 5 = 30 mincí. 8 figurek = 2 balíčky po 3 = 6 mincí.</li><li hidden>Celkem 30 + 6 = 36 mincí. (Menší počet figurek nevyšel.)</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>36 mincí</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-5" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 5</span><span class="pts">4 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Bílá krabička je prázdná, v zelené jsou jen zelené kuličky, v modré jen modré. Modrých je 60. Do bílé přendáme ze zelené a modré tolik kuliček, aby byl ve všech třech krabičkách stejný počet. Ze zelené přendáme o 9 kuliček více než z modré.</p>
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Z modré přendáme <b>m</b> kuliček, ze zelené <b>m + 9</b>. V bílé je pak m + (m + 9) = <b>2m + 9</b>. V modré zůstane 60 − m. Stejně jich je v bílé a v modré.</li></ul></details>
+<div class="sub" data-key="2021D:5.1">
+<p class="q"><b class="sid">5.1</b> Kolik je všech zelených kuliček?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív zjisti m: 60 − m = 2m + 9.</p>
+<div class="sol" hidden><ol><li hidden>Rovnost: 60 − m = 2m + 9. Přičteme m: 60 = 3m + 9, tedy 3m = 51 a <b>m = 17</b>.</li><li hidden>V modré zůstane 60 − 17 = 43, v bílé je 2 · 17 + 9 = 43 ✔. Stejně musí zůstat i v zelené: 43.</li><li hidden>Ze zelené jsme přendali 17 + 9 = 26. Zelených bylo 43 + 26 = 69.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>69 zelených kuliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:5.2">
+<p class="q"><b class="sid">5.2</b> Kolik kuliček zůstane v modré krabičce?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Z modré jsme přendali 17, zbylo 60 − 17 = 43.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>43 kuliček</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:5.3">
+<p class="q"><b class="sid">5.3</b> Kolik zelených kuliček přendáme do bílé?</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Z modré 17 a ze zelené o 9 víc: 17 + 9 = 26.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>26 zelených kuliček</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-6" data-tags="geometrie obvod">
+<h3><span class="num">Úloha 6</span><span class="pts">4 b.</span><span class="tag">geometrie</span><span class="tag">obvod</span></h3>
+<p class="intro">Obrazec ABCDEF se skládá ze čtverce, rovnostranného a rovnoramenného trojúhelníku. Obvod čtverce je 24 cm, obvod rovnoramenného trojúhelníku je o třetinu větší než obvod čtverce.</p>
+<img class="fig" src="../img/2021D_6.png" alt="Obrázek k úloze 6" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Čtverec: strana 24 : 4 = <b>6 cm</b>. Rovnostranný trojúhelník je vlevo a sdílí se čtvercem stranu 6 cm, rovnoramenný vpravo sdílí se čtvercem stranu BD (6 cm, je to jeho základna).</li></ul></details>
+<div class="sub" data-key="2021D:6.1">
+<p class="q"><b class="sid">6.1</b> Obvod rovnostranného trojúhelníku.</p>
+<div class="ctrl"><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<div class="sol" hidden><ol><li hidden>Všechny strany jsou stejné jako strana čtverce, 6 cm.</li><li hidden>Obvod 3 · 6 = 18 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>18 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:6.2">
+<p class="q"><b class="sid">6.2</b> Obvod rovnoramenného trojúhelníku.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Třetina ze 24 je 8.</p>
+<div class="sol" hidden><ol><li hidden>Třetina z 24 cm je 8 cm, o tolik je obvod větší: 24 + 8 = 32 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>32 cm</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:6.3">
+<p class="q"><b class="sid">6.3</b> Obvod celého obrazce ABCDEF.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Do obvodu obrazce nepatří strany, které jsou uvnitř.</p>
+<div class="sol" hidden><ol><li hidden>Rovnoramenný trojúhelník: základna 6 cm, dvě ramena dohromady 32 − 6 = 26 cm.</li><li hidden>Obvod obrazce tvoří: ramena rovnoramenného 26 cm, dvě strany rovnostranného (FA a FE) 2 · 6 = 12 cm a horní a dolní strana čtverce ED a AB 2 · 6 = 12 cm.</li><li hidden>26 + 12 + 12 = 50 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>50 cm</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-7" data-tags="r-sov-n">
+<h3><span class="num">Úloha 7</span><span class="pts">6 b.</span><span class="tag">rýsování</span></h3>
+<div class="sub" data-key="2021D:7.1">
+<p class="q"><b class="sid">7.1</b> Body N, O jsou středy protějších stran AB a CD obdélníku ABCD, bod P leží na straně BC. Sestrojte vrcholy obdélníku ABCD.</p>
+<img class="fig" src="../img/2021D_7-1.png" alt="Obrázek 7.1" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Protější strany obdélníku jsou rovnoběžné a kolmé na spojnici jejich středů.</p>
+<div class="sol" hidden><ol><li hidden>Spojíme N a O. Úsečka NO je kolmá na obě strany AB a CD (je to kolmá „příčka“ obdélníku).</li><li hidden>Bodem N vedeme kolmici k NO: na ní leží strana AB. Bodem O vedeme také kolmici k NO: na ní leží strana CD (obě kolmice jsou rovnoběžné).</li><li hidden>Strana BC je kolmá na AB, tedy rovnoběžná s NO. Bodem P vedeme rovnoběžku s NO. Ta protne AB v <b>B</b> a CD v <b>C</b>.</li><li hidden>N je střed AB, takže A je souměrný s B podle N (kružítkem vyneseme |NB| na druhou stranu). Stejně D podle O.</li><li hidden>Obdélník ABCD narýsujeme.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2021D_7-1k.png" alt="Řešení 7.1" loading="lazy">
+<p class="ans">Výsledek: <b>obdélník ABCD (1 řešení)</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:7.2">
+<p class="q"><b class="sid">7.2</b> L je vrchol rovnoramenného trojúhelníku KLM, S je střed strany LM, každé rameno je dvakrát delší než základna. Bod U leží uvnitř trojúhelníku. Sestrojte K, M. Najděte všechna 3 řešení.</p>
+<img class="fig" src="../img/2021D_7-2.png" alt="Obrázek 7.2" loading="lazy">
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/6)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Nejdřív M. Potom zkus tři možnosti, která strana je základna a který vrchol je „špička“.</p>
+<div class="sol" hidden><ol><li hidden>Bod M leží na polopřímce LS tak, že S je střed LM: kružítkem změříme |LS| a naneseme ho od S dál na polopřímku. Označme délku |LM| = d.</li><li hidden>Rovnoramenný trojúhelník s rameny dvakrát delšími než základna má strany v poměru 2 : 2 : 1. Strana LM je buď rameno, nebo základna.</li><li hidden><b>1. řešení: LM je rameno, špička je M.</b> Platí |MK| = |ML| = d a |LK| = d/2. Kružnice se středem M a poloměrem d a kružnice se středem L a poloměrem d/2 se protnou ve dvou bodech, vybereme ten, pro který leží U uvnitř trojúhelníku. To je <b>K₁</b>.</li><li hidden><b>2. řešení: LM je rameno, špička je L.</b> Platí |LK| = d a |MK| = d/2. Kružnice (L, d) a (M, d/2) se protnou v <b>K₂</b> (opět bod, který nechá U uvnitř).</li><li hidden><b>3. řešení: LM je základna.</b> Platí |KL| = |KM| = 2d. Kružnice (L, 2d) a (M, 2d) se protnou na ose úsečky LM, bod <b>K₃</b> na straně, kde je U.</li><li hidden>Tři trojúhelníky: KₙLM pro n = 1, 2, 3.</li></ol>
+<div class="res" hidden>
+<img class="fig" src="../img/2021D_7-2k.png" alt="Řešení 7.2" loading="lazy">
+<p class="ans">Výsledek: <b>3 řešení: K₁, K₂, K₃</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-8" data-tags="geometrie prostorov-p-edstavivost">
+<h3><span class="num">Úloha 8</span><span class="pts">4 b.</span><span class="tag">geometrie</span><span class="tag">prostorová představivost</span></h3>
+<p class="intro">Ve čtvercové síti jsou tři útvary A, B, C z tmavých čtverců. Ke každému doplníme jediný tmavý čtverec tak, aby byl útvar osově souměrný a měl co nejvíce různých os souměrnosti.</p>
+<img class="fig" src="../img/2021D_8.png" alt="Obrázek k úloze 8" loading="lazy">
+<div class="sub" data-key="2021D:8.1">
+<p class="q"><b class="sid">8.1</b> Útvar A doplněný o čtverec má 4 osy souměrnosti.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Najdi střed útvaru. Kterému čtverci chybí protějšek?</p>
+<div class="sol" hidden><ol><li hidden>Útvar A je souměrný podle svislé osy, ale jediný čtverec vlevo uprostřed nemá protějšek vpravo.</li><li hidden>Doplníme čtverec <b>vpravo uprostřed</b>. Vznikne útvar tvaru kosočtverce, který je souměrný podle svislé osy, vodorovné osy a obou šikmých os (úhlopříček).</li><li hidden>To jsou 4 osy souměrnosti.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A (ano)</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:8.2">
+<p class="q"><b class="sid">8.2</b> Útvar B doplněný o čtverec má 2 osy souměrnosti.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Útvar B vede šikmo, takže osa musí být šikmá.</p>
+<div class="sol" hidden><ol><li hidden>Útvar B tvoří „schody“ šikmo dolů. Doplnit ho lze jen tak, aby vznikla souměrnost podle jedné šikmé osy.</li><li hidden>Doplněním jediného čtverce vznikne souměrnost podle <b>jedné</b> šikmé osy.</li><li hidden>Dvě osy tedy nevyjdou.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+<p class="tip">⭐ Ověř ve čtverečkované síti: přelož papír podél úhlopříčky a zkontroluj, že se čtverce kryjí. Dvě osy žádné doplnění nedá.</p>
+</div></div></div>
+<div class="sub" data-key="2021D:8.3">
+<p class="q"><b class="sid">8.3</b> Útvar C doplněný o čtverec má pouze 1 osu souměrnosti.</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zkus doplnit čtverec vpravo od horního čtverce.</p>
+<div class="sol" hidden><ol><li hidden>Útvar C má 5 čtverců. Doplníme čtverec <b>vpravo od horního čtverce</b>.</li><li hidden>Vznikne obrazec, který je souměrný podle obou šikmých os (úhlopříček).</li><li hidden>Má tedy 2 osy, ne pouze 1.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>N (ne)</b></p>
+<p class="tip">⭐ Ověř si ve čtverečkované síti, že obě úhlopříčky jsou osy souměrnosti.</p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-9" data-tags="grafy-a-tabulky slovn-lohy">
+<h3><span class="num">Úloha 9</span><span class="pts">2 b.</span><span class="tag">grafy a tabulky</span><span class="tag">slovní úlohy</span></h3>
+<p class="intro">Soutěž měla čtyři kola, graf ukazuje první tři. V 1. kole družstvo získalo o 15 bodů méně než ve 2. kole. Ve 4. kole získalo o polovinu více než ve 3. kole.</p>
+<img class="fig" src="../img/2021D_9.png" alt="Obrázek k úloze 9" loading="lazy">
+<div class="sub" data-key="2021D:9">
+<p class="q"><b class="sid">9</b> Kolik bodů získalo družstvo ve 4. kole? (A 25, B 30, C 35, D 40, E jiný počet)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej dílky stupnice u každého sloupce. Kolik bodů je jeden dílek?</p>
+<div class="sol" hidden><ol><li hidden>Z grafu: 1. kolo = 5 dílků, 2. kolo = 8 dílků, 3. kolo = 4 dílky.</li><li hidden>Rozdíl 2. a 1. kola: 8 − 5 = 3 dílky = 15 bodů, takže 1 dílek = 5 bodů.</li><li hidden>3. kolo: 4 · 5 = 20 bodů. O polovinu víc je 20 + 10 = 30 bodů.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 30 bodů</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-10" data-tags="prostorov-p-edstavivost geometrie">
+<h3><span class="num">Úloha 10</span><span class="pts">2 b.</span><span class="tag">prostorová představivost</span><span class="tag">geometrie</span></h3>
+<p class="intro">Díly mají tvar hranolů 1 × 1 × 2 cm. Stavba je ze tří spojených kvádrů s podstavou 3 × 4 cm. Díly jsou naskládané bez mezer tak, aby stavba obsahovala co nejvíc stojících dílů.</p>
+<img class="fig" src="../img/2021D_10.png" alt="Obrázek k úloze 10" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Výšky kvádrů zleva: <b>6 cm</b>, <b>7 cm</b> (je o 2 cm vyšší než pravý) a <b>5 cm</b>. Stojící díl je vysoký 2 cm, ležící 1 cm.</li></ul></details>
+<div class="sub" data-key="2021D:10">
+<p class="q"><b class="sid">10</b> Kolik ležících dílů stavba obsahuje? (A 0, B 6, C 12, D 18, E 24)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Která z výšek 6, 7, 5 jde beze zbytku rozdělit na dvoucentimetrové vrstvy?</p>
+<div class="sol" hidden><ol><li hidden>Stojící díly skládáme do vrstev vysokých 2 cm. Kvádr vysoký 6 cm: 3 vrstvy, žádný ležící díl.</li><li hidden>Kvádr vysoký 7 cm: 3 vrstvy stojících dílů (6 cm) a zbyde 1 cm. Do té poslední vrstvy výšky 1 cm musí ležící díly.</li><li hidden>Kvádr vysoký 5 cm: 2 vrstvy stojících dílů (4 cm) a zbyde 1 cm, opět ležící díly.</li><li hidden>Jedna vrstva výšky 1 cm má podstavu 3 · 4 = 12 čtverečků. Ležící díl zakryje 2 čtverečky, takže se vejde 12 : 2 = 6 dílů.</li><li hidden>Takové vrstvy jsou dvě (u 7 cm a u 5 cm): 2 · 6 = 12 ležících dílů.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 12</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-11" data-tags="slovn-lohy zlomky">
+<h3><span class="num">Úloha 11</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span><span class="tag">zlomky</span></h3>
+<p class="intro">Provaz je 216 cm dlouhý. Třetina tohoto provazu je dvakrát delší než nit. Nit rozstřihneme na tři stejné části.</p>
+<div class="sub" data-key="2021D:11">
+<p class="q"><b class="sid">11</b> O kolik cm je provaz delší než jedna část niti? (A 108, B 168, C 180, D 204, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Jak dlouhá je třetina provazu?</p>
+<div class="sol" hidden><ol><li hidden>Třetina provazu: 216 : 3 = 72 cm.</li><li hidden>Ta je dvakrát delší než nit, takže nit má 72 : 2 = 36 cm.</li><li hidden>Jedna třetina niti: 36 : 3 = 12 cm.</li><li hidden>Provaz je delší o 216 − 12 = 204 cm.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>D) o 204 cm</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-12" data-tags="slovn-lohy logika-a-kombinatorika">
+<h3><span class="num">Úloha 12</span><span class="pts">2 b.</span><span class="tag">slovní úlohy</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">Plot z dlouhých a krátkých tyček. Plot začíná i končí opěrou. Opěra jsou dvě dlouhé tyčky s patkami. Mezi sousedními opěrami jsou jen tyčky bez patek: vždy 3 dlouhé a 4 krátké. Dlouhých tyček je v celém plotu o 80 víc než krátkých.</p>
+<img class="fig" src="../img/2021D_12.png" alt="Obrázek k úloze 12" loading="lazy">
+<div class="sub" data-key="2021D:12">
+<p class="q"><b class="sid">12</b> Kolik patek bylo použito? (A 156, B 158, C 160, D 162, E jiný)</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/5)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Zkus pro 2 a 3 opěry spočítat dlouhé a krátké tyčky a všimni si, jak se rozdíl mění.</p>
+<div class="sol" hidden><ol><li hidden>Mezi dvěma sousedními opěrami jsou 3 dlouhé a 4 krátké, krátkých je tedy o 1 víc. Každá opěra ale přidává 2 dlouhé tyčky.</li><li hidden>Označíme počet opěr n. Mezer mezi nimi je n − 1.</li><li hidden>Dlouhých tyček: 2n (v opěrách) + 3(n − 1) (mezi nimi) = 5n − 3. Krátkých: 4(n − 1) = 4n − 4.</li><li hidden>Rozdíl (5n − 3) − (4n − 4) = n + 1. Má být 80, takže n = 79.</li><li hidden>Každá opěra má 2 patky: 2 · 79 = 158.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>B) 158 patek</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-13" data-tags="po-t-n logika-a-kombinatorika">
+<h3><span class="num">Úloha 13</span><span class="pts">5 b.</span><span class="tag">počítání</span><span class="tag">logika a kombinatorika</span></h3>
+<p class="intro">V nákresech se do prázdných kroužků doplňují čísla podle výpočtů. Šipka s číslem znamená, že druhé číslo je o toto číslo větší (nebo menší, když je záporné) než první. Čísla v posledním kroužku jsou součty.</p>
+<img class="fig" src="../img/2021D_13.png" alt="Obrázek k úloze 13" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Vzor: 4 → +1 → 5 a 4 → +3 → 7, výsledek 5 + 7 = 12. Tedy <b>druhý kroužek = první + (horní šipka)</b>, <b>třetí = první + (dolní šipka)</b>, <b>výsledek = druhý + třetí</b>.</li></ul></details>
+<div class="sub" data-key="2021D:13.1">
+<p class="q"><b class="sid">13.1</b> Číslo v silně ohraničeném kroužku (A–F: menší než 30, 30, 31, 32, 33, větší než 33).</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Třetí kroužek je 18. Odtud najdi první.</p>
+<div class="sol" hidden><ol><li hidden>Třetí = první + 6 = 18, takže první = 12.</li><li hidden>Druhý = první − 1 = 11.</li><li hidden>Výsledek = 11 + 18 = 29, to je číslo menší než 30.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>A) číslo menší než 30</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:13.2">
+<p class="q"><b class="sid">13.2</b> Číslo v silně ohraničeném kroužku (druhý kroužek v prvním nákresu).</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/4)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Pracuj odzadu. Druhý nákres má 64 ve druhém kroužku.</p>
+<div class="sol" hidden><ol><li hidden>Druhý nákres: 64 je první + 3, takže první kroužek druhého nákresu je 61.</li><li hidden>První kroužek druhého nákresu je výsledek prvního nákresu: 61.</li><li hidden>První nákres: první = a, druhý = a + 3, třetí = a − 2. Výsledek (a + 3) + (a − 2) = 2a + 1 = 61, takže a = 30.</li><li hidden>Silný kroužek je druhý: a + 3 = 33.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>E) 33</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:13.3">
+<p class="q"><b class="sid">13.3</b> Číslo v silně ohraničeném kroužku (třetí kroužek v prvním nákresu).</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Opět odzadu: výsledek druhého nákresu je 120.</p>
+<div class="sol" hidden><ol><li hidden>Druhý nákres: první = d, druhý = d − 3, třetí = d − 5. Výsledek (d − 3) + (d − 5) = 2d − 8 = 120, takže 2d = 128 a d = 64.</li><li hidden>První nákres: výsledek je 64. První = a, druhý = a − 3, třetí (silný) = a − 5. Výsledek (a − 3) + (a − 5) = 2a − 8 = 64, takže a = 36.</li><li hidden>Silný kroužek: a − 5 = 31.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>C) 31</b></p>
+</div></div></div>
+</section>
+<section class="task" id="u2021D-14" data-tags="posloupnosti-a-vzory po-t-n">
+<h3><span class="num">Úloha 14</span><span class="pts">4 b.</span><span class="tag">posloupnosti a vzory</span><span class="tag">počítání</span></h3>
+<p class="intro">Do řady po sobě jdoucích kladných celých čísel přidáme za každé číslo dělitelné třemi toto číslo ještě jednou: 1, 2, 3, 3, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, …</p>
+<img class="fig" src="../img/2021D_14.png" alt="Obrázek k úloze 14" loading="lazy">
+<details class="prep"><summary>Nejdřív si připrav údaje (společné pro celou úlohu)</summary><ul><li>Čísla dělitelná třemi (3, 6, 9, …) jsou v řadě dvakrát. Před číslem n je tedy n − 1 čísel a k nim se přičtou kopie násobků 3 menších než n.</li></ul></details>
+<div class="sub" data-key="2021D:14.1">
+<p class="q"><b class="sid">14.1</b> Na kolikátém místě nové řady je číslo 100?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/2)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Spočítej, kolik čísel stojí před 100.</p>
+<div class="sol" hidden><ol><li hidden>Před číslem 100 stojí čísla 1 až 99, to je 99 čísel. Z nich je 99 : 3 = 33 dělitelných třemi, ta jsou v řadě dvakrát, takže přibude 33 kopií.</li><li hidden>Před stovkou je 99 + 33 = 132 míst, číslo 100 je na 133. místě (100 není dělitelné 3, takže je tam jen jednou).</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>na 133. místě</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:14.2">
+<p class="q"><b class="sid">14.2</b> Které číslo je na 100. místě?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/1)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Z předchozího: 100 je na 133. místě. Vrať se zpět.</p>
+<div class="sol" hidden><ol><li hidden>Zkusíme 75: čísel 1 až 75 je 75, dělitelných třemi 75 : 3 = 25, takže 75 čísel + 25 kopií = 100 míst. Číslo 75 je dělitelné třemi, takže 100. místo je jeho druhá kopie.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>75</b></p>
+</div></div></div>
+<div class="sub" data-key="2021D:14.3">
+<p class="q"><b class="sid">14.3</b> Na kolika místech nové řady je mezi čísly 1 až 101 uvedeno sudé číslo?</p>
+<div class="ctrl"><button class="b-hint">Nápověda</button><button class="b-next">Krok za krokem (0/3)</button><button class="b-all">Celé řešení</button><button class="b-done" aria-pressed="false">☐ Zvládnuto</button></div>
+<p class="hint" hidden>💡 Sudá čísla do 101 a ta z nich, která jsou dělitelná třemi.</p>
+<div class="sol" hidden><ol><li hidden>Sudá čísla od 2 do 100: 50 čísel.</li><li hidden>Sudá čísla dělitelná třemi jsou násobky 6: 6, 12, …, 96, je jich 96 : 6 = 16. Ta jsou v řadě dvakrát, přidáme 16 míst.</li><li hidden>50 + 16 = 66 míst.</li></ol>
+<div class="res" hidden>
+<p class="ans">Výsledek: <b>na 66 místech</b></p>
+</div></div></div>
+</section>
+<div class="pager"><a href="2021C.html">← 2021 – varianta C</a><a href="2020A.html">2020 – varianta A →</a></div>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -5,10 +5,11 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
 const root=document.documentElement;
 document.getElementById('theme').onclick=()=>{const t=root.dataset.theme;const dark=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;const n=dark?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('cermat-theme',n)}catch(e){}};
 const menu=document.getElementById('menu');
-function nav(o){document.body.classList.toggle('navopen',o);menu.setAttribute('aria-expanded',o)}
+function nav(o){if(o){const h=document.querySelector('.top').getBoundingClientRect().bottom;root.style.setProperty('--hh',Math.max(h,0)+'px');window.scrollTo(0,window.scrollY)}document.body.classList.toggle('navopen',o);menu.setAttribute('aria-expanded',o);if(o)centerCur()}
 menu.onclick=()=>nav(!document.body.classList.contains('navopen'));
 document.getElementById('shade').onclick=()=>nav(false);
-const cur=document.querySelector('nav a.cur');if(cur)cur.scrollIntoView({block:'center'});
+function centerCur(){const n=document.querySelector('nav'),c=n.querySelector('a.cur');if(c)n.scrollTop=c.offsetTop-n.clientHeight/2+c.offsetHeight/2}
+centerCur();
 function counts(){
  document.querySelectorAll('[data-test]').forEach(a=>{const id=a.dataset.test,n=+a.dataset.n;let c=0;for(const k in done)if(k.startsWith(id+':'))c++;
   const i=a.querySelector('.cnt');i.textContent=c?c+'/'+n:'';i.classList.toggle('full',c>=n)});
